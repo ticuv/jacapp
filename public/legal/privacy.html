@@ -15,25 +15,26 @@
 
 <header><nav><strong>JAC</strong> &nbsp; <a href="../">Pagina principală</a> <a href="index.html">Despre JAC</a> <a href="privacy.html">Confidențialitate</a> <a href="terms.html">Termeni de utilizare</a> <a href="cookies.html">Cookie-uri</a> <a href="asistenta.html">Asistență</a></nav></header>
 <h1>Politica de Confidențialitate – JAC</h1>
-<p class="last-updated"><strong>Actualizat la</strong> 18.11.2026</p>
+<p class="last-updated"><strong>Actualizat la</strong> 21.11.2026</p>
 
 <h2>1. Operatorul datelor</h2>
 <p>Operatorul datelor: <strong>Țicu Vlad-Sebastian</strong>, persoană fizică, dezvoltatorul aplicației JAC („ticuv”). Contact: <strong>vladticu100@gmail.com</strong>.</p>
 <p>Politica se aplică aplicației JAC pentru Android (Google Play) și pentru iPhone (App Store). Particularitățile versiunii pentru iPhone sunt descrise la <a href="#ios">secțiunea 12</a>.</p>
 
 <h2>2. Ce date prelucrăm</h2>
-<p>JAC funcționează complet fără cont. Legislația, favoritele, istoricul, setările și programul de ture rămân pe dispozitivul dumneavoastră. Datele de mai jos se prelucrează doar în situațiile descrise:</p>
+<p>JAC funcționează complet fără cont. Legislația, favoritele, istoricul, setările și programul de ture rămân pe dispozitivul dumneavoastră; programul de ture pleacă de pe telefon doar dacă alegeți să-l partajați cu un partener. Datele de mai jos se prelucrează doar în situațiile descrise:</p>
 <ul>
 <li><strong>Date de autentificare (doar dacă vă conectați):</strong> adresa de e-mail, numele afișat și ID-ul unic al contului cu care vă conectați: contul Google (Google Sign-In) sau, pe iPhone, contul Apple („Sign in with Apple”), prin Firebase Authentication. La „Sign in with Apple” puteți alege „Hide My Email”; în acest caz primim doar o adresă de redirecționare generată de Apple. Nu avem acces la parola dumneavoastră.</li>
 <li><strong>Identificator pseudonimizat al dispozitivului (doar dacă vă conectați):</strong> un identificator pseudonimizat (hash) al dispozitivului, calculat din Android ID, respectiv pe iPhone din identificatorul de furnizor al aplicației („identifierForVendor”). Este o dată cu caracter personal pseudonimizată, nu anonimă. Îl folosim strict pentru a preveni abuzurile la conturile de tip „Fondator” și pentru limita de un cont pe dispozitiv.</li>
 <li><strong>Preferințe și echipaj (doar dacă vă conectați):</strong> setările notificărilor (categorii, ore de liniște), numele afișat în echipaj, codul de echipaj (JAC Crew) și istoricul apartenenței la echipaje.</li>
+<li><strong>Programul partajat cu partenerul (doar dacă partajați):</strong> datele descrise la <a href="#ture">secțiunea 9</a>, împreună cu legătura dintre cei doi parteneri (ID-urile conturilor, prenumele afișate, codul de invitație și data legăturii).</li>
 <li><strong>Token de notificare (doar dacă activați notificările push, pe Android):</strong> Firebase Cloud Messaging prelucrează un token de notificare asociat dispozitivului, necesar pentru livrarea notificărilor pe subiectele alese. Tokenul nu este salvat în baza de date JAC și nu este legat de cont. Când dezactivați notificările din aplicație, aplicația șterge tokenul.</li>
 <li><strong>Date tehnice:</strong> serverele furnizorilor (Google, Cloudflare) pot înregistra date tehnice standard, precum adresa IP și cererile HTTP, când aplicația descarcă actualizări de conținut sau comunică cu contul JAC.</li>
 </ul>
 
 <h2>3. Scopurile și temeiul legal</h2>
 <ul>
-<li><strong>Contul, accesul la JAC PRO, programul Fondator și echipajele:</strong> executarea contractului, adică a licenței de utilizare a aplicației (art. 6 alin. (1) lit. b) din GDPR).</li>
+<li><strong>Contul, accesul la JAC PRO, programul Fondator, echipajele și partajarea programului cu partenerul:</strong> executarea contractului, adică a licenței de utilizare a aplicației (art. 6 alin. (1) lit. b) din GDPR).</li>
 <li><strong>Identificatorul pseudonimizat al dispozitivului (limita de un cont pe dispozitiv, prevenirea abuzurilor):</strong> interesul legitim de a proteja programul Fondator și conturile (art. 6 alin. (1) lit. f) din GDPR).</li>
 <li><strong>Notificările push:</strong> consimțământul dumneavoastră (art. 6 alin. (1) lit. a) din GDPR), pe care îl puteți retrage oricând din setările de notificări ale aplicației sau din setările telefonului.</li>
 <li><strong>Datele tehnice din jurnalele serverelor (IP, cereri HTTP):</strong> interesul legitim de a asigura securitatea și funcționarea serviciilor (art. 6 alin. (1) lit. f) din GDPR).</li>
@@ -43,7 +44,7 @@
 <h2>4. Cui sunt transmise datele</h2>
 <p>Folosim următorii furnizori, ca persoane împuternicite:</p>
 <ul>
-<li><strong>Google</strong> – Firebase Authentication, Firestore, Remote Config, Cloud Messaging și App Check (contul, echipajul, setările și notificările);</li>
+<li><strong>Google</strong> – Firebase Authentication, Firestore, Remote Config, Cloud Messaging și App Check (contul, echipajul, programul partajat cu partenerul, setările și notificările);</li>
 <li><strong>Apple</strong> – „Sign in with Apple”, pe iPhone;</li>
 <li><strong>Cloudflare</strong> – găzduirea și livrarea conținutului legislativ actualizat și a acestui site.</li>
 </ul>
@@ -53,7 +54,7 @@
 <p>Datele din baza de date (Firestore) sunt stocate în regiunea eur3 (Europa). Autentificarea (Firebase Authentication) folosește infrastructura globală Google, ceea ce poate implica transferuri în afara Spațiului Economic European, pe baza clauzelor contractuale standard ale Google. Prelucrările făcute de Apple și de Cloudflare pot implica, de asemenea, transferuri în afara SEE, cu garanțiile prevăzute în politicile acestora.</p>
 
 <h2>6. Cât timp păstrăm datele</h2>
-<p>Datele contului se păstrează cât timp contul este activ și se șterg imediat la ștergerea contului: documentul contului, identificatorul pseudonimizat al dispozitivului și apartenența la echipaj (vezi <a href="stergere-cont.html">Ștergerea contului și a datelor</a>). Jurnalele tehnice ale furnizorilor se păstrează conform politicilor acestora.</p>
+<p>Datele contului se păstrează cât timp contul este activ și se șterg imediat la ștergerea contului: documentul contului, identificatorul pseudonimizat al dispozitivului, apartenența la echipaj, legătura cu partenerul și programul partajat (vezi <a href="stergere-cont.html">Ștergerea contului și a datelor</a>). Programul partajat cu partenerul se păstrează doar cât timp partajarea este activă. Jurnalele tehnice ale furnizorilor se păstrează conform politicilor acestora.</p>
 
 <h2>7. Echipajele (JAC Crew)</h2>
 <p>Numele afișat este vizibil celorlalți membri ai echipajului și oricui deține codul echipajului. Alegeți un nume afișat pe care sunteți de acord să-l vadă colegii.</p>
@@ -61,8 +62,9 @@
 <h2>8. Fără reclame</h2>
 <p>JAC nu afișează și nu va afișa reclame. Aplicația se finanțează exclusiv prin abonamentul opțional JAC PRO. JAC nu folosește servicii de publicitate, identificatorul de publicitate, servicii de analitică, tehnologii de urmărire sau raportare automată a erorilor.</p>
 
-<h2>9. Programul de ture Shiftr</h2>
-<p>Programul de ture Shiftr este privat. Turele, orele, notițele, șabloanele și statisticile pe care le introduceți în Shiftr sunt stocate și prelucrate exclusiv local, pe dispozitivul dumneavoastră. Codul aplicației nu transmite aceste date către dezvoltatorul JAC sau către serverele JAC. Funcțiile online distincte ale JAC (autentificarea și programul Fondator/Crew) pot prelucra date de cont și identificatori tehnici, dar nu primesc programul de ture. Notificările pentru ture sunt notificări locale, programate pe telefon, și nu trec prin servere. Cu configurația actuală, backup-ul automat Android este activ și poate include datele Shiftr în contul Google personal al utilizatorului; pe iPhone, datele pot fi incluse în copia de rezervă iCloud sau a computerului, gestionată de Apple. Aceste copii nu sunt accesibile dezvoltatorului JAC. Datele Shiftr pot părăsi dispozitivul doar dacă exportați sau partajați voluntar un fișier.</p>
+<h2 id="ture">9. Programul de ture și partajarea cu partenerul</h2>
+<p>Turele, orele, notițele, șabloanele și statisticile pe care le introduceți în secțiunea Ture sunt stocate și prelucrate local, pe dispozitivul dumneavoastră. Notificările pentru ture sunt notificări locale, programate pe telefon, și nu trec prin servere. Cu configurația actuală, backup-ul automat Android este activ și poate include aceste date în contul Google personal al utilizatorului; pe iPhone, datele pot fi incluse în copia de rezervă iCloud sau a computerului, gestionată de Apple. Aceste copii nu sunt accesibile dezvoltatorului JAC. Programul poate părăsi dispozitivul doar dacă îl partajați cu un partener sau dacă exportați ori trimiteți voluntar un fișier.</p>
+<p><strong>Partajarea cu partenerul</strong> este opțională și pornește doar după ce amândoi sunteți de acord: unul creează un cod, celălalt îl introduce (amândoi conectați cu un cont). Cât timp partajarea este activă, pentru zilele dintre începutul lunii trecute și următoarele 13 luni se trimit în Firestore: ora de început și de sfârșit, culoarea, prescurtarea turei (de exemplu „Z”, „N”) sau categoria generică („Liber”, „Concediu”, „Recuperare”) și, doar dacă bifați asta la o zi, notița acelei zile. Numele turelor nu pleacă niciodată de pe telefon. Partenerul vede programul, dar nu îl poate modifica. Când opriți partajarea sau vă ștergeți contul, programul publicat se șterge de pe server, iar legătura se oprește pentru amândoi. Codurile de invitație deja folosite și data ultimei legături rămân pe server, fără niciun program de ture, pentru a preveni folosirea abuzivă a invitațiilor; le ștergem la cerere.</p>
 
 <h2>10. Drepturile dumneavoastră</h2>
 <p>Conform GDPR, aveți dreptul de acces, de rectificare, de ștergere, de restricționare a prelucrării, de portabilitate a datelor și de opoziție (în special față de prelucrările întemeiate pe interesul legitim). Puteți retrage oricând consimțământul, fără a afecta legalitatea prelucrării dinainte de retragere.</p>
@@ -76,7 +78,7 @@
 <ul>
 <li><strong>Fără reclame și fără urmărire:</strong> JAC pentru iPhone nu afișează reclame, nu folosește identificatorul de publicitate (IDFA), nu folosește servicii de analitică sau de raportare automată a erorilor și nu vă urmărește în alte aplicații sau site-uri.</li>
 <li><strong>Cont opțional:</strong> aplicația funcționează complet fără cont. Datele de la secțiunea 2 se prelucrează doar dacă vă conectați cu Google sau cu Apple.</li>
-<li><strong>Conexiuni la internet:</strong> doar pentru contul JAC și echipaj (Google Firebase: Authentication, Firestore, Remote Config) și pentru legăturile externe pe care alegeți să le deschideți (de exemplu legislatie.just.ro). Serverele pot înregistra date tehnice standard (adresă IP, cereri HTTP).</li>
+<li><strong>Conexiuni la internet:</strong> doar pentru contul JAC, echipaj și partajarea programului cu partenerul (Google Firebase: Authentication, Firestore, Remote Config) și pentru legăturile externe pe care alegeți să le deschideți (de exemplu legislatie.just.ro). Serverele pot înregistra date tehnice standard (adresă IP, cereri HTTP).</li>
 <li><strong>Notificări:</strong> alarmele de tură sunt notificări locale, programate pe telefon; nu trec prin serverele JAC.</li>
 </ul>
 
