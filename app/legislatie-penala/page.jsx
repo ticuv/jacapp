@@ -1,5 +1,7 @@
 import Link from "next/link";
 import SiteHeader from "@/components/SiteHeader";
+import { JsonLd } from "@/components/Article";
+import { crumbsLd } from "@/lib/seo";
 import SiteFooter from "@/components/SiteFooter";
 import PageEffects from "@/components/PageEffects";
 import { FACTS as F, Stage, Chip, MainCta, CtaBand, Disclaimer } from "@/components/ui";
@@ -50,6 +52,7 @@ export default function PenalPage() {
     <>
       <SiteHeader current="legislatie-penala" />
       <main id="continut">
+        <JsonLd data={{ "@context": "https://schema.org", ...crumbsLd("legislatie-penala", "Penal și CPP") }} />
         <section className="phero">
           <div className="wrap split">
             <div className="copy">

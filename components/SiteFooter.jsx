@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { PAGES, LEGAL } from "./SiteHeader";
+import { GUIDES, PAGES, LEGAL } from "./SiteHeader";
 import { StoreDialog } from "./ui";
 
 // The close of every page: the links and the independence notice, then the name, so large the screen's edge cuts it.
@@ -10,6 +10,9 @@ export default function SiteFooter() {
         <nav className="ft__nav" aria-label="Pagini">
           <Link href="/">Pagina principală</Link>
           {PAGES.map((p) => <Link key={p.key} href={p.href}>{p.label}</Link>)}
+        </nav>
+        <nav className="ft__nav" aria-label="Răspunsuri utile">
+          {GUIDES.filter((g) => g.key !== "mutari-mai").map((g) => <Link key={g.key} href={g.href}>{g.label}</Link>)}
         </nav>
         <nav className="ft__nav" aria-label="Documente">
           {LEGAL.map((l) => <a key={l.href} href={l.href}>{l.label}</a>)}

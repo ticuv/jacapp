@@ -7,11 +7,22 @@ const PAGES = [
   { key: "legi-speciale", href: "/legi-speciale/", label: "Legi speciale" },
   { key: "ghiduri-vizuale", href: "/ghiduri-vizuale/", label: "Ghiduri vizuale" },
   { key: "shiftr", href: "/shiftr/", label: "ÎnGrafic" },
+  { key: "mutari-mai", href: "/mutari-mai/", label: "Mutări MAI" },
+  { key: "chat", href: "/chat/", label: "Chat" },
   { key: "ghid-operativ", href: "/ghid-operativ/", label: "Ghid operativ" },
   { key: "legislatie-penala", href: "/legislatie-penala/", label: "Penal și CPP" },
 ];
-// the bar shows four; the phone menu and the footer show every page
-const NAV = ["legislatie-rutiera", "ghiduri-vizuale", "shiftr", "ghid-operativ"];
+// pages that each answer one question; linked from the footer, from each other and from the home page
+const GUIDES = [
+  { key: "mutari-mai", href: "/mutari-mai/", label: "Cum te muți în MAI" },
+  { key: "program-ture", href: "/program-ture/", label: "Calculator de ture 2027" },
+  { key: "norma-ore-2027", href: "/norma-ore-2027/", label: "Norma de ore 2027" },
+  { key: "punct-amenda", href: "/punct-amenda/", label: "Punctul-amendă" },
+  { key: "plata-amenda-15-zile", href: "/plata-amenda-15-zile/", label: "Plata amenzii în 15 zile" },
+  { key: "concurs-contraventii", href: "/concurs-contraventii/", label: "Concursul de contravenții" },
+];
+// the bar shows five; the phone menu and the footer show every page
+const NAV = ["legislatie-rutiera", "ghiduri-vizuale", "shiftr", "mutari-mai", "chat"];
 const LEGAL = [
   { href: "/legal/privacy.html", label: "Confidențialitate" },
   { href: "/legal/terms.html", label: "Termeni" },
@@ -55,4 +66,4 @@ export default function SiteHeader({ current }) {
   );
 }
 
-export { PAGES, LEGAL };
+export { PAGES, GUIDES, LEGAL };

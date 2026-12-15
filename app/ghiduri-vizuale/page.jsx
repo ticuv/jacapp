@@ -1,5 +1,7 @@
 import Link from "next/link";
 import SiteHeader from "@/components/SiteHeader";
+import { JsonLd } from "@/components/Article";
+import { crumbsLd } from "@/lib/seo";
 import SiteFooter from "@/components/SiteFooter";
 import PageEffects from "@/components/PageEffects";
 import { Stage, Chip, Phone, MainCta, CtaBand } from "@/components/ui";
@@ -78,6 +80,7 @@ export default function GhiduriPage() {
     <>
       <SiteHeader current="ghiduri-vizuale" />
       <main id="continut">
+        <JsonLd data={{ "@context": "https://schema.org", ...crumbsLd("ghiduri-vizuale", "Ghiduri vizuale") }} />
         <section className="phero">
           <div className="wrap split">
             <div className="copy">

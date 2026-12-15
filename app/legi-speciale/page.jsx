@@ -1,5 +1,8 @@
 import Link from "next/link";
 import SiteHeader from "@/components/SiteHeader";
+import { JsonLd } from "@/components/Article";
+import { QuoteBand } from "@/components/Reviews";
+import { crumbsLd } from "@/lib/seo";
 import SiteFooter from "@/components/SiteFooter";
 import PageEffects from "@/components/PageEffects";
 import { FACTS as F, Stage, Chip, MainCta, CtaBand, Disclaimer, Lock } from "@/components/ui";
@@ -42,6 +45,7 @@ export default function LegiSpecialePage() {
     <>
       <SiteHeader current="legi-speciale" />
       <main id="continut">
+        <JsonLd data={{ "@context": "https://schema.org", ...crumbsLd("legi-speciale", "Legi speciale") }} />
         <section className="phero">
           <div className="wrap split">
             <div className="copy">
@@ -85,6 +89,8 @@ export default function LegiSpecialePage() {
             </ul>
           </div>
         </section>
+
+        <QuoteBand who="Tanaka Senshin" />
 
         <section className="sec" aria-labelledby="fisa-title">
           <div className="wrap split split--flip">

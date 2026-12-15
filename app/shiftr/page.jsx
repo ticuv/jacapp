@@ -1,11 +1,14 @@
 import Link from "next/link";
 import SiteHeader from "@/components/SiteHeader";
+import { JsonLd } from "@/components/Article";
+import { QuoteBand } from "@/components/Reviews";
+import { crumbsLd } from "@/lib/seo";
 import SiteFooter from "@/components/SiteFooter";
 import PageEffects from "@/components/PageEffects";
 import { Stage, Chip, MainCta, CtaBand } from "@/components/ui";
 
 export const metadata = {
-  title: "ÎnGrafic: turele, norma și orele suplimentare, calculate | JAC",
+  title: "Planificator de ture: normă și ore suplimentare | ÎnGrafic, JAC",
   description: "Planificatorul de ture ÎnGrafic din JAC: programul generat (12/24, 12/48, 24/72), widgeturi, alarme de tură, norma lunii cu sărbătorile legale, orele suplimentare și soldul calculate automat, raportul PDF lunar. Datele rămân pe telefon.",
   alternates: { canonical: "https://aplicatiajac.ro/shiftr/" },
   openGraph: { title: "ÎnGrafic în JAC: norma și orele suplimentare, calculate", url: "https://aplicatiajac.ro/shiftr/", siteName: "JAC", locale: "ro_RO", type: "website", images: [{ url: "https://aplicatiajac.ro/assets/img/og-jac-2026-11.jpg", width: 1200, height: 630 }] },
@@ -51,6 +54,7 @@ export default function InGraficPage() {
     <>
       <SiteHeader current="shiftr" />
       <main id="continut">
+        <JsonLd data={{ "@context": "https://schema.org", ...crumbsLd("shiftr", "ÎnGrafic") }} />
         <section className="phero">
           <div className="wrap split">
             <div className="copy">
@@ -104,8 +108,11 @@ export default function InGraficPage() {
             <ul className="tiles tiles--4">
               {NEW.map(([t, d], i) => <li key={t} className="tile glass" data-r="" style={{ "--d": i % 4 }}><h3>{t}</h3><p>{d}</p></li>)}
             </ul>
+            <div className="btns"><Link className="link-arrow" href="/program-ture/">Încearcă pe site calculatorul de ture 2027</Link></div>
           </div>
         </section>
+
+        <QuoteBand who="Adrian T." />
 
         <section className="sec" id="calcul" aria-labelledby="calc-title">
           <div className="wrap split split--flip">

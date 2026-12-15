@@ -2,12 +2,16 @@ import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import Laurels from "@/components/Laurels";
 import PageEffects from "@/components/PageEffects";
-import { Phone, MainCta, PlayBanner } from "@/components/ui";
+import Link from "next/link";
+import Reviews, { RatingLine } from "@/components/Reviews";
+import { JsonLd } from "@/components/Article";
+import { Phone, MainCta, PlayBanner, Stage } from "@/components/ui";
+import { homeLd } from "@/lib/seo";
 
-const DESC = "JAC – Legislație și Ture: 36 de module offline, peste 4.600 de fișe, 65 de acte integrale, 12 ghiduri vizuale cu fotografii, ghidul operativ și planificatorul de ture ÎnGrafic. Aplicație independentă pentru Android și iPhone.";
+const DESC = "Aplicația pentru polițiști, jandarmi și pompieri: legislație offline cu peste 4.600 de fișe, amenzi calculate, planificator de ture, chat între colegi și mutări MAI. Independentă, pe Android și iPhone.";
 
 export const metadata = {
-  title: "JAC – Legislație și Ture | Unicul instrument legislativ care le are pe toate",
+  title: "JAC: legislație, ture și mutări MAI, într-o singură aplicație",
   description: DESC,
   alternates: { canonical: "https://aplicatiajac.ro/" },
   openGraph: {
@@ -22,17 +26,10 @@ export const metadata = {
   twitter: { card: "summary_large_image" },
 };
 
-const LD = {
-  "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  name: "JAC – Legislație și Ture",
-  operatingSystem: "Android, iOS",
-  applicationCategory: "ReferenceApplication",
-  description: DESC,
-  url: "https://aplicatiajac.ro/",
-  inLanguage: "ro",
-  contentRating: "PEGI 3",
-};
+const LD = homeLd(DESC, [
+  "Codul penal, Codul rutier și legi speciale, offline", "65 de acte normative în text integral", "Amenda și punctele calculate pe fiecare faptă",
+  "Ghiduri vizuale cu fotografii", "Planificator de ture cu normă și ore suplimentare", "Chat între colegi, pe armă și pe județ", "Anunțuri de mutare în MAI, cu potriviri",
+]);
 
 /* The hero deck: six real screens. One stands at the centre for a second, then they all slide one place right to
    left (the one on the right comes to the centre, the centre one goes left), the way the old home page did it. */
@@ -45,10 +42,10 @@ export default function HomePage() {
     <>
       <SiteHeader current="home" />
       <main id="continut">
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(LD) }} />
+        <JsonLd data={LD} />
 
         <section className="hero" aria-labelledby="hero-title" data-hero="">
-          <PlayBanner className="os-marks--hero" />
+          <div className="hero__top"><RatingLine /><PlayBanner /></div>
           <div className="hero__head">
             <h1 id="hero-title" className="hero__title">
               <span className="ln dim">Toată legea.</span>{" "}
@@ -82,7 +79,7 @@ export default function HomePage() {
             </div>
           </div>
           <div className="hero__foot wrap">
-            <p className="hero__line">Cod penal, rutier, legi speciale, ghiduri vizuale și turele tale. Offline.</p>
+            <p className="hero__line">Cod penal, rutier, legi speciale, ghiduri și ture, offline. Plus chat și mutări între colegi.</p>
             <MainCta className="btn" />
           </div>
         </section>
@@ -149,6 +146,26 @@ export default function HomePage() {
                 </figure>
               </div>
             </div>
+          </div>
+        </section>
+
+        <Reviews />
+
+        <section className="sec mut" id="mutari" aria-labelledby="mut-title">
+          <div className="wrap split split--flip">
+            <div className="copy">
+              <h2 id="mut-title" className="h2">Mutări MAI. <span className="soft">Îți găsești omul la schimb.</span></h2>
+              <p className="lead">Spui unde ești și unde vrei să ajungi. JAC îți arată primul colegul care vrea exact invers, iar dacă acceptă, vorbiți în privat.</p>
+              <ul className="checks">
+                <li><b>Poliție, Frontieră, Jandarmerie, ISU</b> și alte structuri, din toată țara.</li>
+                <li><b>Chat pe armă și pe județ</b>, chat de echipaj și Speța zilei.</li>
+                <li><b>Numărul tău de telefon</b> nu apare în anunț.</li>
+              </ul>
+              <div className="btns"><Link className="link-arrow" href="/mutari-mai/">Cum te muți în MAI</Link><Link className="link-arrow" href="/chat/">Vezi chatul</Link></div>
+            </div>
+            <Stage front="app-mutari" back="app-mutari-mesaj" backRight
+              frontAlt="Secțiunea Mutări din JAC: anunțuri ale colegilor, cu eticheta Potrivire perfectă pentru cei care vor exact locul tău."
+              backAlt="Conversație privată în JAC între doi colegi care vor să facă schimb de locuri." />
           </div>
         </section>
 
@@ -233,6 +250,19 @@ export default function HomePage() {
               </li>
             </ul>
             <p className="gal2__note wrap">Ghidurile au scop exclusiv educativ și de identificare. Fotografiile sunt ilustrații.</p>
+          </div>
+        </section>
+
+        <section className="sec sec--tight quick" aria-labelledby="quick-title">
+          <div className="wrap">
+            <h2 id="quick-title" className="h2">Răspunsuri rapide.</h2>
+            <ul className="quick__list">
+              <li><Link href="/program-ture/"><b>Câte ore ies pe 12/24 cu 12/48?</b><span>Calculator de ture pentru 2027</span></Link></li>
+              <li><Link href="/norma-ore-2027/"><b>Câte ore are fiecare lună din 2027?</b><span>Norma, cu sărbătorile scăzute</span></Link></li>
+              <li><Link href="/punct-amenda/"><b>Cât este punctul-amendă?</b><span>216,25 lei și amenzile pe clase</span></Link></li>
+              <li><Link href="/plata-amenda-15-zile/"><b>Cât se plătește în 15 zile?</b><span>Jumătate din minimul amenzii</span></Link></li>
+              <li><Link href="/concurs-contraventii/"><b>Cum se cumulează amenzile?</b><span>Concursul de contravenții, cu exemple</span></Link></li>
+            </ul>
           </div>
         </section>
 

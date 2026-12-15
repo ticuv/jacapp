@@ -1,11 +1,14 @@
 import Link from "next/link";
 import SiteHeader from "@/components/SiteHeader";
+import { JsonLd } from "@/components/Article";
+import { QuoteBand } from "@/components/Reviews";
+import { crumbsLd } from "@/lib/seo";
 import SiteFooter from "@/components/SiteFooter";
 import PageEffects from "@/components/PageEffects";
 import { FACTS as F, Stage, Chip, MainCta, CtaBand, Disclaimer } from "@/components/ui";
 
 export const metadata = {
-  title: "Regim rutier: 10 module, amenda calculată | JAC",
+  title: "Codul rutier offline: amenzi, puncte și sancțiuni | JAC",
   description: "Codul rutier, taxi, ride-sharing, rovinieta, transport rutier, regimul drumurilor, tahograf, parcări, RCA și procedurile rutiere: 10 module offline, cu clasa de sancțiune, punctele-amendă (216,25 lei) și punctele de penalizare calculate pe fiecare fișă.",
   alternates: { canonical: "https://aplicatiajac.ro/legislatie-rutiera/" },
   openGraph: { title: "Regim rutier în JAC: 10 module, amenda calculată", url: "https://aplicatiajac.ro/legislatie-rutiera/", siteName: "JAC", locale: "ro_RO", type: "website", images: [{ url: "https://aplicatiajac.ro/assets/img/og-jac-2026-11.jpg", width: 1200, height: 630 }] },
@@ -37,6 +40,7 @@ export default function RutierPage() {
     <>
       <SiteHeader current="legislatie-rutiera" />
       <main id="continut">
+        <JsonLd data={{ "@context": "https://schema.org", ...crumbsLd("legislatie-rutiera", "Regim rutier") }} />
         <section className="phero">
           <div className="wrap split">
             <div className="copy">
@@ -160,6 +164,8 @@ export default function RutierPage() {
             <div style={{ marginTop: 28 }} data-r=""><Disclaimer /></div>
           </div>
         </section>
+
+        <QuoteBand who="Iulian2221" />
 
         <CtaBand title="Codul rutier, fără semnal." />
       </main>

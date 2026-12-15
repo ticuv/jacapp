@@ -1,5 +1,7 @@
 import Link from "next/link";
 import SiteHeader from "@/components/SiteHeader";
+import { JsonLd } from "@/components/Article";
+import { crumbsLd } from "@/lib/seo";
 import SiteFooter from "@/components/SiteFooter";
 import PageEffects from "@/components/PageEffects";
 import { Stage, Chip, MainCta, CtaBand, Disclaimer } from "@/components/ui";
@@ -23,6 +25,7 @@ export default function GhidOperativPage() {
     <>
       <SiteHeader current="ghid-operativ" />
       <main id="continut">
+        <JsonLd data={{ "@context": "https://schema.org", ...crumbsLd("ghid-operativ", "Ghid operativ") }} />
         <section className="phero">
           <div className="wrap split">
             <div className="copy">
