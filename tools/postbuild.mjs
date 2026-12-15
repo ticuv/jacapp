@@ -8,6 +8,7 @@
 import { readdirSync, statSync, copyFileSync, existsSync, readFileSync, writeFileSync } from "node:fs";
 import { join, extname } from "node:path";
 import { addLastmod } from "./sitemap.mjs";
+import { ANSWERS } from "../lib/answers.mjs";
 
 const base = (process.env.BASE_PATH || "").replace(/\/$/, "");
 const TEXT = new Set([".html", ".txt", ".css", ".js", ".json", ".xml"]);
@@ -38,5 +39,8 @@ const rebase = (dir) => {
 };
 mirror("out");
 if (base) rebase("out");
+// 4. llms.txt ends with the same answers as /intrebari/
+const qa = ANSWERS.map((g) => `## ${g.title}\n\n${g.items.map(([q, a, law]) => `### ${q}\n${a}${law ? ` (Temei: ${law})` : ""}`).join("\n\n")}`).join("\n\n");
+writeFileSync("out/llms.txt", `${readFileSync("out/llms.txt", "utf8").trimEnd()}\n\n${qa}\n`);
 const dated = addLastmod();
 console.log(`postbuild: prefetch payloads mirrored${base ? `, URLs prefixed with ${base}` : ""}, sitemap lastmod on ${dated} URLs`);

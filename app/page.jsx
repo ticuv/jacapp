@@ -262,6 +262,7 @@ export default function HomePage() {
               <li><Link href="/punct-amenda/"><b>Cât este punctul-amendă?</b><span>216,25 lei și amenzile pe clase</span></Link></li>
               <li><Link href="/plata-amenda-15-zile/"><b>Cât se plătește în 15 zile?</b><span>Jumătate din minimul amenzii</span></Link></li>
               <li><Link href="/concurs-contraventii/"><b>Cum se cumulează amenzile?</b><span>Concursul de contravenții, cu exemple</span></Link></li>
+              <li><Link href="/intrebari/"><b>Ai altă întrebare?</b><span>Legislație, ture și mutări, cu articolul de lege</span></Link></li>
             </ul>
           </div>
         </section>

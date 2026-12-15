@@ -1040,3 +1040,10 @@ button { -webkit-user-select: none; user-select: none; }
 .quote-band .quote { margin: 0; padding: 0; background: none; }
 .quote-band blockquote { max-width: 34ch; font-size: clamp(1.5rem, 1.1rem + 1.8vw, 2.5rem); font-weight: 500; line-height: 1.25; letter-spacing: -0.03em; text-wrap: pretty; }
 .quote-band .revs__who { justify-content: flex-start; }
+
+/* the questions page: subjects to jump to, the legal basis under each answer */
+.art__jump ul { display: flex; flex-wrap: wrap; gap: 10px; }
+.art__jump a { display: block; padding: 10px 16px; border-radius: 999px; background: #0b1120; font-size: 15px; text-decoration: none; transition: background-color .2s; }
+.art__jump a:hover { background: #142037; }
+.art .art__q .art__law { margin-top: 6px; font-size: var(--step-small); color: var(--blue-l); }
+.art__links { display: grid; gap: 12px; margin-top: 32px; }

@@ -14,6 +14,7 @@ const PAGES = [
 ];
 // pages that each answer one question; linked from the footer, from each other and from the home page
 const GUIDES = [
+  { key: "intrebari", href: "/intrebari/", label: "Întrebări și răspunsuri" },
   { key: "mutari-mai", href: "/mutari-mai/", label: "Cum te muți în MAI" },
   { key: "program-ture", href: "/program-ture/", label: "Calculator de ture 2027" },
   { key: "norma-ore-2027", href: "/norma-ore-2027/", label: "Norma de ore 2027" },

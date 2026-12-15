@@ -12,13 +12,14 @@ export function JsonLd({ data }) {
 export const PORTAL = "https://legislatie.just.ro/Public/DetaliiDocument/";
 
 /* A page that answers one question: the short answer first, then the detail, the questions and the legal sources.
-   `faq` is [[question, plain-text answer]]: the same text is shown and described in the structured data. */
-export default function Article({ slug, crumb, title, h1, description, answer, aside, children, faq, sources, cta, ctaText }) {
+   `faq` is [[question, plain-text answer]]: the same text is shown and described in the structured data.
+   A page that lays its questions out itself passes them as `ld` instead. */
+export default function Article({ slug, crumb, title, h1, description, answer, aside, children, faq, ld, sources, cta, ctaText }) {
   return (
     <>
       <SiteHeader current={slug} />
       <main id="continut">
-        <JsonLd data={articleLd({ slug, crumb, title, description, faq })} />
+        <JsonLd data={articleLd({ slug, crumb, title, description, faq: ld || faq })} />
         <section className="phero">
           <div className={aside ? "wrap split" : "wrap"}>
             <div className="copy">
