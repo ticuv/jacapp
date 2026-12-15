@@ -159,12 +159,12 @@ export default function HomePage() {
               <ul className="checks">
                 <li><b>Poliție, Frontieră, Jandarmerie, ISU</b> și alte structuri, din toată țara.</li>
                 <li><b>Chat pe armă și pe județ</b>, chat de echipaj și Speța zilei.</li>
-                <li><b>Numărul tău de telefon</b> nu apare în anunț.</li>
+                <li><b>Anunțul e anonim.</b> Numele tău se vede abia după ce o cerere e acceptată.</li>
               </ul>
               <div className="btns"><Link className="link-arrow" href="/mutari-mai/">Cum te muți în MAI</Link><Link className="link-arrow" href="/chat/">Vezi chatul</Link></div>
             </div>
-            <Stage front="mutari-lista" back="mutari-mesaj" backRight
-              frontAlt="Secțiunea Mutări din JAC: anunțuri ale colegilor, cu eticheta Potrivire perfectă pentru cei care vor exact locul tău."
+            <Stage front="mutari-anonim" back="mutari-mesaj" backRight
+              frontAlt="Secțiunea Mutări din JAC: anunțuri anonime, de tipul „Coleg din Cluj”, cu eticheta Potrivire perfectă pentru cei care vor exact locul tău."
               backAlt="Conversație privată în JAC între doi colegi care vor să facă schimb de locuri." />
           </div>
         </section>

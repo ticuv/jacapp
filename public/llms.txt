@@ -4,7 +4,7 @@
 
 ## Pagini
 - [Întrebări și răspunsuri](https://aplicatiajac.ro/intrebari/): legislație, amenzi, ture și mutări în MAI, cu temeiul legal
-- [Mutări MAI](https://aplicatiajac.ro/mutari-mai/): mutarea la cerere și la schimb, termene și temei legal, anunțuri în aplicație
+- [Mutări MAI](https://aplicatiajac.ro/mutari-mai/): mutarea la cerere și la schimb, termene și temei legal, anunțuri anonime în aplicație
 - [Chat](https://aplicatiajac.ro/chat/): canale pe armă și județ, echipaj, mesaje private
 - [Calculator de ture 2027](https://aplicatiajac.ro/program-ture/): 12/24, 12/48, 24/72, 24/48
 - [Norma de ore 2027](https://aplicatiajac.ro/norma-ore-2027/): zile și ore lucrătoare pe luni, sărbători legale

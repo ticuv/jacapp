@@ -14,7 +14,7 @@ export const metadata = pageMeta(P);
 const FAQ = [
   ["Cine poate intra în chatul JAC?", "Chatul e făcut pentru colegii din Poliție, Poliția de Frontieră, Jandarmerie, ISU și din alte structuri. Îți trebuie aplicația JAC, un cont Google sau Apple și acceptarea regulilor."],
   ["Cât costă chatul?", "Acum este deschis tuturor, fără plată. Dacă accesul se schimbă, vei fi anunțat în aplicație înainte."],
-  ["Ce nume văd ceilalți?", "Prenumele și inițiala numelui, de exemplu „Ion P.”. Arma și județul le arăți lângă nume doar dacă vrei."],
+  ["Ce nume văd ceilalți?", "Prenumele și inițiala numelui, de exemplu „Ion P.”. Arma și județul le arăți lângă nume doar dacă vrei. În Mutări, anunțul tău e anonim: apare „Coleg din Cluj”."],
   ["Cât timp rămân mesajele?", "Mesajele se șterg automat după 45 de zile."],
   ["Ce fac dacă mă deranjează cineva?", "Raportezi mesajul sau blochezi persoana. Un mesaj care strânge 5 raportări valabile de la colegi se ascunde automat, iar cine e sancționat poate contesta din aplicație."],
   ["Pot găsi un coleg pentru mutare?", "Da. Secțiunea Mutări din chat arată unde vor să se mute colegii și îți pune primele anunțurile care se potrivesc cu al tău."],
@@ -51,7 +51,7 @@ export default function ChatPage() {
       </section>
       <section aria-labelledby="mutari">
         <h2 id="mutari">Mutări, fără să cauți prin sute de comentarii</h2>
-        <p>Spui unde ești și unde vrei să ajungi. Aplicația compară anunțurile și îți arată primul colegul care vrea exact invers. Îi trimiți o cerere, iar dacă acceptă, vorbiți în privat. Numărul de telefon nu apare nicăieri.</p>
+        <p>Spui unde ești și unde vrei să ajungi. Aplicația compară anunțurile și îți arată primul colegul care vrea exact invers. Anunțurile sunt anonime: apare „Coleg din Cluj”, nu numele. Îi trimiți o cerere, iar dacă acceptă, vă vedeți numele și vorbiți în privat.</p>
         <p><Link className="link-arrow" href="/mutari-mai/">Cum te muți în MAI, la cerere sau la schimb</Link></p>
       </section>
       <section aria-labelledby="reguli">

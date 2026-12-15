@@ -21,6 +21,7 @@ const FAQ = [
   ["Care e diferența dintre mutare și transfer?", "Mutarea se face între structuri ale MAI. Transferul polițistului se face către alte instituții de apărare, ordine publică și securitate națională, cu aprobarea ministrului afacerilor interne."],
   ["Un jandarm se poate transfera la Poliție?", "Cadrele militare pot fi transferate în unități de poliție numai după ce susțin concursul organizat în condițiile OMAI 140/2016, potrivit art. 12 alin. (6) din Anexa nr. 7."],
   ["Cum găsesc un coleg la schimb?", "În aplicația JAC, la Chat, secțiunea Mutări. Pui un anunț cu locul în care ești și până la trei județe în care vrei să ajungi. Dacă un coleg vrea exact invers, anunțul lui apare primul, cu eticheta „Potrivire perfectă”."],
+  ["Îmi apare numele în anunțul de mutare?", "Nu. Colegii văd „Coleg din Cluj”, categoria ta, locul în care ești și unde vrei să ajungi. Vă vedeți numele abia după ce unul dintre voi acceptă cererea celuilalt."],
 ];
 
 export default function MutariPage() {
@@ -29,8 +30,8 @@ export default function MutariPage() {
       {...P}
       h1={<>Mutări MAI, <span className="soft">la cerere sau la schimb.</span></>}
       answer={<>Te poți muta la cerere pe un post vacant, cu acordul ambelor unități. Dacă nu există post vacant, <b>te poți muta la schimb cu un coleg</b> care vrea locul tău. În JAC îl găsești și vorbiți direct.</>}
-      aside={<Stage front="mutari-lista" back="mutari-anunt" backRight priority
-        frontAlt="Secțiunea Mutări din chatul JAC: anunțuri ale colegilor, cu locul în care sunt, județele în care vor să ajungă și eticheta Potrivire perfectă."
+      aside={<Stage front="mutari-anonim" back="mutari-anunt" backRight priority
+        frontAlt="Secțiunea Mutări din chatul JAC: anunțuri anonime, de tipul „Coleg din Cluj”, cu locul în care sunt, județele în care vor să ajungă și eticheta Potrivire perfectă."
         backAlt="Un anunț de mutare în JAC: Iași, Poliție, cu destinațiile Cluj și Brașov." />}
       faq={FAQ}
       sources={[
@@ -51,10 +52,10 @@ export default function MutariPage() {
       <section aria-labelledby="jac">
         <h2 id="jac">Cum găsești un coleg la schimb în JAC</h2>
         <ol className="art__steps">
-          <li><b>Pui anunțul.</b> Alegi județul și arma în care ești, apoi până la trei județe în care vrei să ajungi. Poți alege „orice armă”.</li>
+          <li><b>Pui anunțul.</b> Alegi județul și arma în care ești, apoi până la trei județe în care vrei să ajungi. Poți alege „orice armă”. Numele tău nu apare: ceilalți văd doar „Coleg din Cluj”.</li>
           <li><b>Vezi întâi ce ți se potrivește.</b> Cine e unde vrei tu și vrea unde ești tu apare primul, cu eticheta „Potrivire perfectă”. Poți căuta și după județ sau armă.</li>
-          <li><b>Apeși „Sunt interesat”.</b> Colegul îți vede județul și arma, plus un mesaj, dacă vrei să-i scrii ceva.</li>
-          <li><b>Vorbiți în privat.</b> Dacă acceptă, se deschide o conversație doar între voi doi. Numărul de telefon nu apare în anunț; îl dai doar dacă vrei.</li>
+          <li><b>Apeși „Sunt interesat”.</b> Colegul vede unde ești, nu și cum te cheamă. Poți adăuga un mesaj.</li>
+          <li><b>Vorbiți în privat.</b> Dacă acceptă, vă vedeți numele și se deschide o conversație doar între voi doi. Numărul de telefon nu apare în anunț; îl dai doar dacă vrei.</li>
         </ol>
         <p>Anunțul rămâne activ 60 de zile și îl poți modifica oricând. Secțiunea e deschisă colegilor din Poliție, Poliția Rutieră, Poliția de Frontieră, Jandarmerie, ISU și din alte structuri. Pe lângă Mutări ai și <Link href="/chat/">chatul cu colegii</Link>, pe armă și pe județ.</p>
       </section>
