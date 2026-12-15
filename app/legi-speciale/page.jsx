@@ -74,7 +74,7 @@ export default function LegiSpecialePage() {
             <div className="sec__head">
               <p className="eyebrow" data-r="">Ce conține</p>
               <h2 id="list-title" className="h2" data-r="">{F.speciale} de domenii. <span className="soft">8 gratuite.</span></h2>
-              <p className="lead" data-r="">Primele 8 legi speciale sunt în Basic, gratuit. Restul sunt PREMIUM, gratuite pentru Fondatori: intră cu Google până pe 15 ianuarie 2027 și le ai gratuit până la lansarea comercială.</p>
+              <p className="lead" data-r="">Primele 8 legi speciale sunt gratuite, în Basic. Acum se deschid fără limită; de la lansarea comercială vor avea un număr limitat de accesări pe lună. Cu PRO le ai pe toate {F.speciale}, nelimitat. Intră cu Google până pe 15 ianuarie 2027, devii Fondator și ai PRO gratuit până la lansare, apoi la jumătate de preț.</p>
             </div>
             <ul className="mods" style={{ marginTop: 0 }}>
               {LAWS.map((l, i) => (

@@ -272,6 +272,7 @@ export default function HomePage() {
             <Laurels />
             <h2 id="pro-title" className="pro2__title">Perioada fondatorilor.</h2>
             <p className="pro2__text">Intră cu Google în aplicație până pe 15 ianuarie 2027 și devii Fondator: ai toate funcțiile PRO gratuit până la lansarea comercială, apoi încă 30 de zile (sau 60, într-un echipaj). După aceea păstrezi prețul de fondator, 5 lei pe lună sau 50 lei pe an, cât timp abonamentul rămâne activ.</p>
+            <p className="pro2__text">Fără PRO, de la lansarea comercială rămân gratuite doar 8 dintre legile speciale, cu <b>accesări limitate pe lună</b>. Cu PRO, le deschizi pe toate, oricând, <b>fără limită</b>.</p>
             <div className="plans2" data-plans="">
               <h3 className="sr-only">Prețuri</h3>
               <div className="plans2__names" role="group" aria-label="Alege planul">
@@ -324,7 +325,7 @@ export default function HomePage() {
                 </section>
                 <section className="plans2__plan" data-for-plan="basic" aria-label="Basic">
                   <p className="plans2__price"><b className="mono">0 lei</b><span>gratuit, fără reclame</span></p>
-                  <p className="plans2__text">Cele 8 legi speciale de bază, legislația integrală, ghidul vizual Fumat și calendarul ÎnGrafic, fără reclame. Fără celelalte ghiduri vizuale, fără calculele avansate din ÎnGrafic, fără ghidul operativ și fără modulele PRO. Când vrei mai mult, PRO pornește de la 3,33 lei pe lună.</p>
+                  <p className="plans2__text">8 legi speciale, legislația integrală, ghidul vizual Fumat și calendarul ÎnGrafic. Acum, cele 8 legi se deschid fără limită; de la lansarea comercială vor avea un număr limitat de accesări pe lună. Codul rutier, Codul penal, celelalte ghiduri vizuale și ghidul operativ sunt în PRO, nelimitat, de la 3,33 lei pe lună în echipaj.</p>
                 </section>
               </div>
             </div>
@@ -342,7 +343,7 @@ export default function HomePage() {
                   <thead><tr><th scope="col">Funcție</th><th scope="col">Basic</th><th scope="col">PRO</th></tr></thead>
                   <tbody>
                     <tr className="cmp__group"><th scope="rowgroup" colSpan="3">Legislație</th></tr>
-                    <tr><th scope="row">8 legi speciale de bază<small>Legea 61/1991, 60/1991, 4/2008, 349/2002, 217/2003, 54/2012, OUG 55/2002 și OUG 97/2005</small></th><td>Da</td><td className="cmp__pro">Da</td></tr>
+                    <tr><th scope="row">8 legi speciale de bază<small>Legea 61/1991, 60/1991, 4/2008, 349/2002, 217/2003, 54/2012, OUG 55/2002 și OUG 97/2005. În Basic, accesările vor fi limitate pe lună de la lansarea comercială.</small></th><td>limitat, de la lansare</td><td className="cmp__pro">nelimitat</td></tr>
                     <tr><th scope="row">Celelalte 14 legi speciale<small>arme, droguri, pirotehnice, silvic, drone, pescuit, vânătoare, pază, mediu, animale, alegeri și altele</small></th><td className="cmp__no">—</td><td className="cmp__pro">Da</td></tr>
                     <tr><th scope="row">Codul penal, CPP și procedura operativă<small>4 module, 1.369 de articole</small></th><td className="cmp__no">—</td><td className="cmp__pro">Da</td></tr>
                     <tr><th scope="row">Regim rutier, cu amenda calculată<small>10 module, 1.015 fapte și proceduri</small></th><td className="cmp__no">—</td><td className="cmp__pro">Da</td></tr>
