@@ -26,7 +26,7 @@ export default function ChatPage() {
       {...P}
       h1={<>Chatul colegilor, <span className="soft">pe armă și pe județ.</span></>}
       answer={<>JAC are un chat pentru <b>polițiști, jandarmi și pompieri</b>: un canal național, canalul armei și al județului tău, chat de echipaj și mesaje private. Tot acolo găsești colegi pentru mutări.</>}
-      aside={<Stage front="app-chat" back="app-chat-toti" backRight priority
+      aside={<Stage front="chat-lista" back="chat-toti" backRight priority
         frontAlt="Lista de conversații din chatul JAC: Mutări, Anunțuri, mesaje private, canalele #Toți, #Poliție și #Iași și Speța zilei."
         backAlt="Canalul național #Toți din chatul JAC, cu mesaje între colegi din mai multe arme." />}
       faq={FAQ}

@@ -163,7 +163,7 @@ export default function HomePage() {
               </ul>
               <div className="btns"><Link className="link-arrow" href="/mutari-mai/">Cum te muți în MAI</Link><Link className="link-arrow" href="/chat/">Vezi chatul</Link></div>
             </div>
-            <Stage front="app-mutari" back="app-mutari-mesaj" backRight
+            <Stage front="mutari-lista" back="mutari-mesaj" backRight
               frontAlt="Secțiunea Mutări din JAC: anunțuri ale colegilor, cu eticheta Potrivire perfectă pentru cei care vor exact locul tău."
               backAlt="Conversație privată în JAC între doi colegi care vor să facă schimb de locuri." />
           </div>

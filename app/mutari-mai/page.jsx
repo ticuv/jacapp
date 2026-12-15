@@ -29,7 +29,7 @@ export default function MutariPage() {
       {...P}
       h1={<>Mutări MAI, <span className="soft">la cerere sau la schimb.</span></>}
       answer={<>Te poți muta la cerere pe un post vacant, cu acordul ambelor unități. Dacă nu există post vacant, <b>te poți muta la schimb cu un coleg</b> care vrea locul tău. În JAC îl găsești și vorbiți direct.</>}
-      aside={<Stage front="app-mutari" back="app-mutari-anunt" backRight priority
+      aside={<Stage front="mutari-lista" back="mutari-anunt" backRight priority
         frontAlt="Secțiunea Mutări din chatul JAC: anunțuri ale colegilor, cu locul în care sunt, județele în care vor să ajungă și eticheta Potrivire perfectă."
         backAlt="Un anunț de mutare în JAC: Iași, Poliție, cu destinațiile Cluj și Brașov." />}
       faq={FAQ}
