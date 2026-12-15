@@ -15,7 +15,7 @@ export function Stars() {
 export function RatingLine() {
   return (
     <a className="rating" href="#recenzii">
-      <Stars /><span>Peste <b>{OVER}</b> de evaluări, media 5,0</span>
+      <Stars /><span>Peste <b>{OVER}</b> de evaluări de 5 stele</span>
     </a>
   );
 }
