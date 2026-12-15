@@ -1,5 +1,5 @@
 import { APPSTORE_URL, AppleMark, GooglePlayMark, PLAY_URL } from "./ui";
-import { FIVE_STAR, RATINGS, REVIEWS } from "@/lib/reviews";
+import { OVER, RATINGS, REVIEWS } from "@/lib/reviews";
 
 const STORE = { play: ["Google Play", PLAY_URL, GooglePlayMark], ios: ["App Store", APPSTORE_URL, AppleMark] };
 
@@ -15,7 +15,7 @@ export function Stars() {
 export function RatingLine() {
   return (
     <a className="rating" href="#recenzii">
-      <Stars /><span>Peste <b>{FIVE_STAR}</b> de evaluări de 5 stele</span>
+      <Stars /><span>Peste <b>{OVER}</b> de evaluări, media 5,0</span>
     </a>
   );
 }
