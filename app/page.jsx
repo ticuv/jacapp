@@ -156,11 +156,13 @@ export default function HomePage() {
             <div className="copy">
               <h2 id="str-title" className="h2">Unde lucrezi? <span className="soft">Vezi legile structurii tale.</span></h2>
               <ul className="quick__list">
+                <li><Link href="/jandarmerie/"><b>Jandarmerie</b><span>24 de legi: ordine publică, adunări, stadioane, silvic</span></Link></li>
+                <li><Link href="/politie/"><b>Poliție</b><span>31 de legi speciale, Codul penal și CPP</span></Link></li>
+                <li><Link href="/legislatie-rutiera/"><b>Poliția Rutieră</b><span>1.024 de fapte și proceduri, cu amenda și punctele</span></Link></li>
+                <li><Link href="/politia-de-frontiera/"><b>Poliția de Frontieră</b><span>28 de legi: frontieră, străini, accize</span></Link></li>
                 <li><Link href="/isu/"><b>ISU</b><span>265 de fapte, cu amenda: incendii, protecție civilă, Seveso</span></Link></li>
                 <li><Link href="/penitenciare/"><b>Penitenciare (ANP)</b><span>78 de fișe: uz de armă, drepturi, pază, escortă</span></Link></li>
                 <li><Link href="/mapn/"><b>Armată (MApN)</b><span>78 de fișe: statut, uz de armă, concedii, uniformă</span></Link></li>
-                <li><Link href="/legislatie-rutiera/"><b>Poliția Rutieră</b><span>1.024 de fapte și proceduri, cu amenda și punctele</span></Link></li>
-                <li><Link href="/legi-speciale/"><b>Poliție, Frontieră, Jandarmerie</b><span>37 de legi speciale, filtrate după competența ta</span></Link></li>
               </ul>
             </div>
             <Stage front="alege-structura" back="anp-acasa" backRight

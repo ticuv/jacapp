@@ -34,7 +34,7 @@ const GUIDES = [
   {
     id: "pirotehnice", tag: "Pirotehnice", law: "Legea 126/1995 · HG 1102/2014", shot: "app-ghid-pirotehnice",
     t: "Pirotehnice, după etichetă.",
-    p: "Categoriile F1–F4, T1–T2 și P1–P2, ce are voie publicul, orele și distanțele interzise, cine constată și plata a jumătate din minim în 15 zile.",
+    p: "Categoriile F1–F4, T1–T2 și P1–P2, ce are voie publicul, orele și distanțele interzise, cine constată și plata a jumătate din amenda aplicată, în 15 zile.",
     list: ["Pe teren: citești eticheta și categoria", "F1 permis publicului, de la 16 ani; restul doar pirotehnicienilor", "Unde și când e interzis", "Sancțiuni și plata în 15 zile"],
     alt: "Ghidul Pirotehnice din JAC, tab-ul Categorii: categoria F1, permisă publicului de la 16 ani, cu fotografia a patru articole numerotate (artificii de tort, steluțe, pocnitori) și regimul de vânzare din art. 37 alin. (1) din Legea 126/1995.",
     chips: [["tl", "blue", "Categoria", "F1 · de la 16 ani"], ["br", "", "Categorii", "F1–F4 · T · P"]],

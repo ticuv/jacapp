@@ -6,6 +6,9 @@
 - [Întrebări și răspunsuri](https://aplicatiajac.ro/intrebari/): legislație, amenzi, ture și mutări în MAI, cu temeiul legal
 - [Mutări MAI](https://aplicatiajac.ro/mutari-mai/): mutarea la cerere și la schimb, termene și temei legal, anunțuri anonime în aplicație
 - [Chat](https://aplicatiajac.ro/chat/): canale pe armă și județ, echipaj, mesaje private
+- [JAC pentru Jandarmerie](https://aplicatiajac.ro/jandarmerie/): 24 de legi speciale, 1.216 fapte, cu amenzile
+- [JAC pentru Poliție](https://aplicatiajac.ro/politie/): 31 de legi speciale, 1.839 de fapte, Codul penal și CPP
+- [JAC pentru Poliția de Frontieră](https://aplicatiajac.ro/politia-de-frontiera/): 28 de legi speciale, 1.424 de fapte
 - [JAC pentru ISU](https://aplicatiajac.ro/isu/): 265 de fapte la incendii, protecție civilă, situații de urgență și Seveso, cu amenzile
 - [JAC pentru penitenciare (ANP)](https://aplicatiajac.ro/penitenciare/): 78 de fișe despre uz de armă, drepturi, obligații și serviciu
 - [JAC pentru militari (MApN)](https://aplicatiajac.ro/mapn/): 78 de fișe despre uz de armă, statut, uniformă și serviciu

@@ -3,6 +3,11 @@ import { PLAY_URL } from "@/components/ui";
 
 // These groups drive the desktop bar, the phone menu and the footer, so all three share the same names and order.
 const UNITS = [
+  { key: "jandarmerie", href: "/jandarmerie/", label: "Jandarmerie" },
+  { key: "politie", href: "/politie/", label: "Poliție" },
+  // the traffic police's page is the fines page, listed again under "Ce face", where it is marked as current
+  { key: "politia-rutiera", href: "/legislatie-rutiera/", label: "Poliția Rutieră" },
+  { key: "politia-de-frontiera", href: "/politia-de-frontiera/", label: "Poliția de Frontieră" },
   { key: "isu", href: "/isu/", label: "ISU" },
   { key: "penitenciare", href: "/penitenciare/", label: "Penitenciare (ANP)" },
   { key: "mapn", href: "/mapn/", label: "Armată (MApN)" },
@@ -50,7 +55,7 @@ export default function SiteHeader({ current }) {
           </Link>
           <nav className="nav" aria-label="Navigare principală">
             {PAGES.filter((p) => NAV.includes(p.key)).map((p) => <Link key={p.key} href={p.href} {...here(p.key)}>{p.label}</Link>)}
-            <Link href="/#structuri" {...(UNITS.some((u) => u.key === current) ? { "aria-current": "true" } : {})}>ISU · ANP · MApN</Link>
+            <Link href="/#structuri" {...(UNITS.some((u) => u.key === current) ? { "aria-current": "true" } : {})}>Structura ta</Link>
           </nav>
           <a className="hdr__cta" href={PLAY_URL} rel="noopener" data-open-store="" aria-haspopup="dialog" aria-label="Descarcă JAC acum">
             <span className="hdr__cta-l">Descarcă acum</span><span className="hdr__cta-s" aria-hidden="true">Descarcă</span>
