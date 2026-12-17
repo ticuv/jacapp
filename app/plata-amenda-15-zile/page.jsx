@@ -42,8 +42,9 @@ export default function PlataPage() {
         <p>Posibilitatea de a plăti jumătate din minim în 15 zile se menționează în procesul-verbal, împreună cu termenul de contestare și instanța la care se depune plângerea.</p>
       </section>
       <section aria-labelledby="exceptie">
-        <h2 id="exceptie">O excepție: construcții și urbanism</h2>
+        <h2 id="exceptie">Excepții: construcții și incendii</h2>
         <p>La amenzile privind autorizarea construcțiilor și urbanismul, reducerea se calculează din amenda aplicată, nu din minim. Nu se aplică lucrărilor făcute fără autorizația cerută de lege sau cu încălcarea ei.</p>
+        <p>La apărarea împotriva incendiilor, jumătatea din minim nu se aplică faptelor grave de la art. 45 pct. V și VI din Legea 307/2006, de exemplu punerea în funcțiune fără autorizația de securitate la incendiu (art. 47 alin. (6)).</p>
       </section>
     </Article>
   );

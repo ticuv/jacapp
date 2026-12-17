@@ -1,11 +1,14 @@
 # JAC – Legislație și Ture
 
-> Aplicație românească, independentă, pentru polițiști, jandarmi și pompieri: legislație offline, amenzi calculate, planificator de ture, chat între colegi și anunțuri de mutare în MAI. Disponibilă pe Android și iPhone. Nu este afiliată MAI sau altei instituții publice.
+> Aplicație românească, independentă, pentru polițiști, jandarmi, pompieri, polițiști de penitenciare și militari: legislație offline, amenzi calculate, planificator de ture, chat între colegi și anunțuri de mutare în MAI. Disponibilă pe Android și iPhone. Nu este afiliată MAI sau altei instituții publice.
 
 ## Pagini
 - [Întrebări și răspunsuri](https://aplicatiajac.ro/intrebari/): legislație, amenzi, ture și mutări în MAI, cu temeiul legal
 - [Mutări MAI](https://aplicatiajac.ro/mutari-mai/): mutarea la cerere și la schimb, termene și temei legal, anunțuri anonime în aplicație
 - [Chat](https://aplicatiajac.ro/chat/): canale pe armă și județ, echipaj, mesaje private
+- [JAC pentru ISU](https://aplicatiajac.ro/isu/): 265 de fapte la incendii, protecție civilă, situații de urgență și Seveso, cu amenzile
+- [JAC pentru penitenciare (ANP)](https://aplicatiajac.ro/penitenciare/): 78 de fișe despre uz de armă, drepturi, obligații și serviciu
+- [JAC pentru militari (MApN)](https://aplicatiajac.ro/mapn/): 78 de fișe despre uz de armă, statut, uniformă și serviciu
 - [Calculator de ture 2027](https://aplicatiajac.ro/program-ture/): 12/24, 12/48, 24/72, 24/48
 - [Norma de ore 2027](https://aplicatiajac.ro/norma-ore-2027/): zile și ore lucrătoare pe luni, sărbători legale
 - [Punctul-amendă](https://aplicatiajac.ro/punct-amenda/): valoarea și amenzile rutiere pe clase

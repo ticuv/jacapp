@@ -8,7 +8,7 @@ import { JsonLd } from "@/components/Article";
 import { Phone, MainCta, PlayBanner, Stage } from "@/components/ui";
 import { homeLd } from "@/lib/seo";
 
-const DESC = "Aplicația pentru polițiști, jandarmi și pompieri: legislație offline cu peste 4.600 de fișe, amenzi calculate, planificator de ture, chat între colegi și mutări MAI. Independentă, pe Android și iPhone.";
+const DESC = "Aplicația pentru polițiști, jandarmi, pompieri, penitenciare și militari: legislație offline cu peste 4.600 de fișe, amenzi calculate, planificator de ture, chat și mutări MAI. Pe Android și iPhone.";
 
 export const metadata = {
   title: "JAC: legislație, ture și mutări MAI, într-o singură aplicație",
@@ -166,6 +166,23 @@ export default function HomePage() {
             <Stage front="mutari-anonim" back="mutari-mesaj" backRight
               frontAlt="Secțiunea Mutări din JAC: anunțuri anonime, de tipul „Coleg din Cluj”, cu eticheta Potrivire perfectă pentru cei care vor exact locul tău."
               backAlt="Conversație privată în JAC între doi colegi care vor să facă schimb de locuri." />
+          </div>
+        </section>
+
+        <section className="sec quick" id="structuri" aria-labelledby="str-title">
+          <div className="wrap split">
+            <div className="copy">
+              <h2 id="str-title" className="h2">Îți alegi structura. <span className="soft">Vezi doar ce e al tău.</span></h2>
+              <p className="lead">Poliție, Rutieră, Frontieră, Jandarmerie, dar și:</p>
+              <ul className="quick__list">
+                <li><Link href="/isu/"><b>ISU</b><span>265 de fapte la incendii, protecție civilă și Seveso, cu amenda</span></Link></li>
+                <li><Link href="/penitenciare/"><b>Penitenciare (ANP)</b><span>78 de fișe: uz de armă, drepturi, pază, escortă</span></Link></li>
+                <li><Link href="/mapn/"><b>Armată (MApN)</b><span>78 de fișe: statut, uz de armă, concedii, uniformă</span></Link></li>
+              </ul>
+            </div>
+            <Stage front="anp-acasa" back="isu-legi" backRight
+              frontAlt="Prima pagină din JAC pentru penitenciare: Uzul de armă, Drepturi și obligații, În serviciu, apoi legile în text integral."
+              backAlt="Legile pentru ISU în JAC: Incendii, Prevenirea incendiilor, Protecția civilă, Situații de urgență și Seveso." />
           </div>
         </section>
 

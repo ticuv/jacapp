@@ -12,7 +12,7 @@ const P = {
 export const metadata = pageMeta(P);
 
 const FAQ = [
-  ["Cine poate intra în chatul JAC?", "Chatul e făcut pentru colegii din Poliție, Poliția de Frontieră, Jandarmerie, ISU și din alte structuri. Îți trebuie aplicația JAC, un cont Google sau Apple și acceptarea regulilor."],
+  ["Cine poate intra în chatul JAC?", "Chatul e făcut pentru colegii din Poliție, Poliția de Frontieră, Jandarmerie, ISU, penitenciare, MApN și din alte structuri. Îți trebuie aplicația JAC, un cont Google sau Apple și acceptarea regulilor."],
   ["Cât costă chatul?", "Acum este deschis tuturor, fără plată. Dacă accesul se schimbă, vei fi anunțat în aplicație înainte."],
   ["Ce nume văd ceilalți?", "Prenumele și inițiala numelui, de exemplu „Ion P.”. Arma și județul le arăți lângă nume doar dacă vrei. În Mutări, anunțul tău e anonim: apare „Coleg din Cluj”."],
   ["Cât timp rămân mesajele?", "Mesajele se șterg automat după 45 de zile."],
@@ -39,7 +39,7 @@ export default function ChatPage() {
           head={["Canal", "Pentru ce e bun", "Cine îl vede"]}
           rows={[
             ["#Toți", "Discuții între toate armele, din toată țara", "Toți colegii din chat"],
-            ["Canalul armei", "Poliție, Frontieră, Jandarmerie, ISU și celelalte", "Cei care au ales aceeași armă"],
+            ["Canalul armei", "Poliție, Frontieră, Jandarmerie, ISU, ANP, MApN și celelalte", "Cei care au ales aceeași armă"],
             ["Canalul județului", "Ce e de vorbit local", "Cei care au ales același județ"],
             ["Echipajul", "Tu și colegii de tură", "Doar membrii echipajului"],
             ["Mesaje private", "Conversații unu la unu", "Doar voi doi"],

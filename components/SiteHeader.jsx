@@ -11,6 +11,9 @@ const PAGES = [
   { key: "chat", href: "/chat/", label: "Chat" },
   { key: "ghid-operativ", href: "/ghid-operativ/", label: "Ghid operativ" },
   { key: "legislatie-penala", href: "/legislatie-penala/", label: "Penal și CPP" },
+  { key: "isu", href: "/isu/", label: "Pentru ISU" },
+  { key: "penitenciare", href: "/penitenciare/", label: "Pentru penitenciare" },
+  { key: "mapn", href: "/mapn/", label: "Pentru militari" },
 ];
 // pages that each answer one question; linked from the footer, from each other and from the home page
 const GUIDES = [
