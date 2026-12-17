@@ -8,14 +8,14 @@ import PageEffects from "@/components/PageEffects";
 import { FACTS as F, Stage, Chip, MainCta, CtaBand, Disclaimer } from "@/components/ui";
 
 export const metadata = {
-  title: "Codul rutier offline: amenzi, puncte și sancțiuni | JAC",
+  title: "Amenzi rutiere 2026: Codul rutier, puncte și sancțiuni | JAC",
   description: "Codul rutier, taxi, ride-sharing, rovinieta, transport rutier, regimul drumurilor, tahograf, parcări, RCA și procedurile rutiere: 10 module offline, cu clasa de sancțiune, punctele-amendă (216,25 lei) și punctele de penalizare calculate pe fiecare fișă.",
   alternates: { canonical: "https://aplicatiajac.ro/legislatie-rutiera/" },
   openGraph: { title: "Regim rutier în JAC: 10 module, amenda calculată", url: "https://aplicatiajac.ro/legislatie-rutiera/", siteName: "JAC", locale: "ro_RO", type: "website", images: [{ url: "https://aplicatiajac.ro/assets/img/og-jac-2026-11.jpg", width: 1200, height: 630 }] },
 };
 
 const MODULES = [
-  { c: "#DC2626", t: "Codul rutier", a: "OUG 195/2002 + HG 1391/2006 (regulamentul)", n: "541 de fapte" },
+  { c: "#DC2626", t: "Codul rutier", a: "OUG 195/2002 + HG 1391/2006 (regulamentul)", n: "553 de fapte" },
   { c: "#2F6BFF", t: "Proceduri rutiere", a: "Măsuri tehnico-administrative, reținerea permisului, dovada înlocuitoare, reguli pentru minori", n: "31 de proceduri" },
   { c: "#F59E0B", t: "Taxi și închiriere", a: "Legea 38/2003", n: "71 de fapte" },
   { c: "#22C55E", t: "Transport alternativ (ride-sharing)", a: "OUG 49/2019", n: "20 de fapte" },
@@ -40,13 +40,13 @@ export default function RutierPage() {
     <>
       <SiteHeader current="legislatie-rutiera" />
       <main id="continut">
-        <JsonLd data={{ "@context": "https://schema.org", ...crumbsLd("legislatie-rutiera", "Regim rutier") }} />
+        <JsonLd data={{ "@context": "https://schema.org", ...crumbsLd("legislatie-rutiera", "Amenzi rutiere") }} />
         <section className="phero">
           <div className="wrap split">
             <div className="copy">
-              <ol className="crumbs" aria-label="Unde ești"><li><Link href="/">Acasă</Link></li><li aria-current="page">Regim rutier</li></ol>
+              <ol className="crumbs" aria-label="Unde ești"><li><Link href="/">Acasă</Link></li><li aria-current="page">Amenzi rutiere</li></ol>
               <p className="eyebrow" data-r="">Regim rutier · {F.rutierModules} module · {F.rutierFapte} fapte și proceduri</p>
-              <h1 className="h1" data-r="">Amenda, <span className="soft">calculată pe fișă.</span></h1>
+              <h1 className="h1" data-r="">Amenda, <span className="soft">gata calculată.</span></h1>
               <p className="lead" data-r="">Clasa de sancțiune, punctele-amendă, amenda în lei și punctele de penalizare, pe aceeași fișă, fără semnal. Punctul-amendă este <b className="mono">216,25 lei</b> de la 01.07.2026.</p>
               <div className="btns" data-r=""><MainCta /><a className="btn btn--glass" href="#module">Cele 10 module</a></div>
             </div>
@@ -56,7 +56,7 @@ export default function RutierPage() {
               backAlt="Căutarea „telefon” în toată secțiunea Regim rutier din JAC: 10 fapte găsite, prima fiind folosirea telefonului fără mâini libere de către conducătorul auto, clasa a III-a, 6–8 puncte-amendă, apoi aceeași faptă pentru biciclete și trotinete electrice."
               backRight
               priority
-              frontAlt="Lista Regim rutier din JAC: 10 module și 1.011 fapte și proceduri. Sus, valoarea punctului-amendă de 216,25 lei, valabilă de la 1 iulie 2026; apoi Codul rutier (541 de fapte), Proceduri rutiere (31), Legea 38/2003 (71), OUG 49/2019 (20), Legea 226/2023 (17), HG 1317/2023 (173), OG 43/1997 (63) și OG 37/2007 (91)."
+              frontAlt="Lista Regim rutier din JAC, pentru Poliția rutieră: sus, valoarea punctului-amendă de 216,25 lei, valabilă de la 1 iulie 2026, și calculatorul; dedesubt, 10 module, de la Codul rutier (553 de fapte) și Proceduri rutiere la Legea 38/2003, OUG 49/2019, Legea 226/2023, HG 1317/2023 și OG 43/1997."
             >
               <Chip pos="tl" tone="blue" k="Punct-amendă">216,25 lei</Chip>
               <Chip pos="br" k="Regim rutier">10 module</Chip>
@@ -68,8 +68,8 @@ export default function RutierPage() {
           <div className="wrap">
             <div className="sec__head">
               <p className="eyebrow" data-r="">Modulele</p>
-              <h2 id="mod-title" className="h2" data-r="">Tot traficul, în 10 module.</h2>
-              <p className="lead" data-r="">De la Codul rutier și regulament la taxi, tahograf și RCA. Fiecare modul se deschide pe fișe căutabile, cu filtre pe act, contravenții, proceduri și infracțiuni.</p>
+              <h2 id="mod-title" className="h2" data-r="">Regimul rutier, în 10 module.</h2>
+              <p className="lead" data-r="">De la Codul rutier și regulament la taxi, tahograf și RCA. În fiecare modul cauți fapta și filtrezi după act, contravenții, proceduri sau infracțiuni.</p>
             </div>
             <ul className="mods" style={{ marginTop: 0 }}>
               {MODULES.map((m, i) => (
@@ -85,7 +85,7 @@ export default function RutierPage() {
         <section className="sec" aria-labelledby="fisa-title">
           <div className="wrap split split--flip">
             <div className="copy">
-              <p className="eyebrow" data-r="">Anatomia unei fișe</p>
+              <p className="eyebrow" data-r="">Cum arată o fișă</p>
               <h2 id="fisa-title" className="h2" data-r="">Tot ce scrii în PV, <span className="soft">într-un singur ecran.</span></h2>
               <ol className="anat">
                 <li className="glass" data-r=""><b>Descrierea faptei</b>, exact cum o prevede actul normativ.</li>
@@ -93,7 +93,7 @@ export default function RutierPage() {
                 <li className="glass" data-r="" style={{ "--d": 2 }}><b>Clasa de sancțiune și punctele-amendă</b>, cu amenda în lei calculată.</li>
                 <li className="glass" data-r="" style={{ "--d": 3 }}><b>Punctele de penalizare</b> și jumătatea din minimul amenzii, plătibilă în 15 zile.</li>
                 <li className="glass" data-r="" style={{ "--d": 4 }}><b>Măsurile complementare</b>: suspendarea dreptului de a conduce, reținerea permisului, punctele de penalizare ca sancțiune complementară și cumulul de 15 puncte, cu înștiințarea scrisă.</li>
-                <li className="glass" data-r="" style={{ "--d": 5 }}><b>„Citește art. … integral”</b> deschide articolul în Legislație integrală, iar fișa se trimite colegilor ca imagine sau ca text.</li>
+                <li className="glass" data-r="" style={{ "--d": 5 }}><b>„Citește art. … integral”</b> deschide articolul în Legislație integrală, iar fișa o poți trimite colegilor ca imagine sau ca text.</li>
               </ol>
             </div>
             <div>
@@ -152,7 +152,7 @@ export default function RutierPage() {
           <div className="wrap">
             <div className="sec__head">
               <p className="eyebrow" data-r="">Proceduri rutiere</p>
-              <h2 id="proc-title" className="h2" data-r="">Pașii de după amendă.</h2>
+              <h2 id="proc-title" className="h2" data-r="">Permisul, certificatul, vehiculul.</h2>
             </div>
             <ul className="tiles tiles--4">
               <li className="tile glass" data-r=""><h3>Reținerea permisului</h3><p>Când se reține, pentru cât timp și ce se consemnează.</p></li>
@@ -167,7 +167,7 @@ export default function RutierPage() {
 
         <QuoteBand who="Iulian2221" />
 
-        <CtaBand title="Codul rutier, fără semnal." />
+        <CtaBand title="Codul rutier, și fără semnal." />
       </main>
       <SiteFooter />
       <PageEffects page="legislatie-rutiera" />

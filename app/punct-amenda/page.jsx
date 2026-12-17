@@ -35,7 +35,7 @@ export default function PunctAmendaPage() {
         ["HG 146/2026 privind salariul minim brut pe țară", `${PORTAL}308231`],
         ["OG 2/2001 privind regimul juridic al contravențiilor, art. 7 și 28", `${PORTAL}307794`],
       ]}
-      cta="Amenda, calculată pe fișă."
+      cta="Amenda, gata calculată."
     >
       <section aria-labelledby="clase">
         <h2 id="clase">Amenzile rutiere pe clase de sancțiuni</h2>
@@ -47,7 +47,7 @@ export default function PunctAmendaPage() {
         <p>Amenda se află înmulțind numărul de puncte-amendă cu 216,25 lei. Suma redusă se calculează din minimul clasei, nu din amenda aplicată. Vezi <Link href="/plata-amenda-15-zile/">cum se plătește jumătate din minim în 15 zile</Link>.</p>
       </section>
       <section aria-labelledby="jac">
-        <h2 id="jac">În JAC, calculul e făcut pe fiecare faptă</h2>
+        <h2 id="jac">În JAC, amenda e calculată la fiecare faptă</h2>
         <p>Cauți fapta și vezi pe aceeași fișă clasa, punctele-amendă, suma în lei, punctele de penalizare și măsurile complementare. Când se schimbă punctul-amendă, se recalculează toate amenzile rutiere.</p>
         <Quote who="AlinCruZ" />
         <p><Link className="link-arrow" href="/legislatie-rutiera/">Cele 10 module de regim rutier</Link></p>

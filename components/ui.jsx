@@ -2,17 +2,17 @@
 
 /* One place for the numbers the whole site quotes, so the home page and the detail pages never disagree. */
 export const FACTS = {
-  modules: 36,
-  fise: "4.600",
-  integrale: 65,
+  modules: 57,
+  fise: "5.500",
+  integrale: 122,
   ghiduri: 12,
   rutierModules: 10,
-  rutierFapte: "1.015",
-  speciale: 22,
-  specialeFapte: "2.267",
+  rutierFapte: "1.024",
+  speciale: 37,
+  specialeFapte: "2.994",
   penalModules: 4,
   penalArticole: "1.369",
-  capitole: 15,
+  capitole: 21,
   punctAmenda: "216,25",
 };
 

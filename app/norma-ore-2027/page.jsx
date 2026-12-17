@@ -37,7 +37,7 @@ export default function NormaPage() {
       answer={<>Anul 2027 are <b>{sum("days")} de zile lucrătoare și {num(sum("hours"))} ore</b>, la un program de 8 ore pe zi, cu sărbătorile legale scăzute.</>}
       faq={FAQ}
       sources={[["Codul muncii (Legea 53/2003), art. 112 și 139, forma din 27.04.2026", `${PORTAL}309240`]]}
-      cta="Norma, calculată singură."
+      cta="Norma, calculată automat."
       ctaText="ÎnGrafic, planificatorul din JAC, știe norma fiecărei luni și îți arată cât ai lucrat peste ea."
     >
       <section aria-labelledby="tabel">

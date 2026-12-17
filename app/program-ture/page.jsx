@@ -14,11 +14,11 @@ export const metadata = pageMeta(P);
 
 const FAQ = [
   ["Ce înseamnă program 12/24 cu 12/48?", "Lucrezi 12 ore de zi, ai 24 de ore libere, lucrezi 12 ore de noapte, apoi ai 48 de ore libere. Ciclul se reia la 4 zile: zi, noapte, liber, liber."],
-  ["Câte ore pe lună ies la 12/24 cu 12/48?", "În medie 42 de ore pe săptămână, adică 180 de ore într-o lună de 30 de zile. Norma unei luni cu 20 de zile lucrătoare este de 160 de ore."],
-  ["Câte ore pe lună ies la 24/72?", "Tot 42 de ore pe săptămână în medie, adică aproximativ 180 de ore la 30 de zile: o tură de 24 de ore la fiecare 4 zile."],
+  ["Câte ore pe lună se lucrează la 12/24 cu 12/48?", "În medie 42 de ore pe săptămână, adică 180 de ore într-o lună de 30 de zile. Norma unei luni cu 20 de zile lucrătoare este de 160 de ore."],
+  ["Câte ore pe lună se lucrează la 24/72?", "Tot 42 de ore pe săptămână în medie, adică aproximativ 180 de ore la 30 de zile: o tură de 24 de ore la fiecare 4 zile."],
   ["Cum se calculează orele suplimentare la ture?", "Scazi norma lunii din orele lucrate. Norma este numărul de zile lucrătoare înmulțit cu 8 ore, fără sărbătorile legale care cad de luni până vineri."],
   ["Cum se numără o tură de noapte care trece în altă lună?", "Orele se împart la miezul nopții. Dintr-o tură 19:00–07:00 începută în ultima zi a lunii, 5 ore intră în luna aceea și 7 ore în luna următoare."],
-  ["Există o aplicație care face programul de ture singură?", "Da. ÎnGrafic, planificatorul din aplicația JAC, pune turele până la sfârșitul anului după tiparul ales și calculează norma, orele peste normă, alarmele și raportul PDF lunar."],
+  ["Există o aplicație care face automat programul de ture?", "Da. ÎnGrafic, planificatorul din aplicația JAC, pune turele până la sfârșitul anului după tiparul ales și calculează norma, orele peste normă, alarmele și raportul PDF lunar."],
 ];
 
 export default function ProgramTurePage() {
@@ -32,8 +32,8 @@ export default function ProgramTurePage() {
         ["Codul muncii (Legea 53/2003), art. 112, 114, 115, 120–123, 125, 126 și 139", `${PORTAL}309240`],
         ["Legea 360/2002 privind Statutul polițistului, art. 39", `${PORTAL}36819`],
       ]}
-      cta="Tot anul, din câteva atingeri."
-      ctaText="ÎnGrafic, planificatorul din JAC, pune turele până la sfârșitul anului și ține calculul orelor."
+      cta="Programul pe tot anul, gata făcut."
+      ctaText="ÎnGrafic, planificatorul din JAC, pune turele până la sfârșitul anului și calculează orele."
     >
       <section aria-labelledby="calculator">
         <h2 id="calculator">Calculator de ture</h2>
@@ -41,7 +41,7 @@ export default function ProgramTurePage() {
         <Quote who="Adrian T." />
       </section>
       <section aria-labelledby="tipare">
-        <h2 id="tipare">Câte ore ies la fiecare tipar</h2>
+        <h2 id="tipare">Câte ore lucrezi la fiecare tipar</h2>
         <Table
           caption="Media de ore pentru cele mai folosite programe de ture"
           head={["Program", "Cum arată", "Ore pe săptămână", "Ore în 30 de zile"]}
@@ -53,7 +53,7 @@ export default function ProgramTurePage() {
             ["12/24", "12 ore lucrate, 24 libere, fără pauza de 48", "56", "240"],
           ]}
         />
-        <p>Codul muncii cere ca o zi de lucru de 12 ore să fie urmată de 24 de ore de repaus. Tot el limitează timpul de muncă la 48 de ore pe săptămână, cu tot cu orele suplimentare. Se poate depăși dacă media pe 4 luni rămâne sub această limită. De aceea 12/24 fără pauza de 48 de ore și 24/48 nu se pot ține continuu după regula generală.</p>
+        <p>Codul muncii cere ca o zi de lucru de 12 ore să fie urmată de 24 de ore de repaus. Timpul de muncă este limitat la 48 de ore pe săptămână, inclusiv orele suplimentare. Limita se poate depăși dacă media pe 4 luni rămâne sub 48 de ore. De aceea 12/24 fără pauza de 48 de ore și 24/48 nu pot fi aplicate permanent, potrivit regulii generale.</p>
       </section>
       <section aria-labelledby="norma">
         <h2 id="norma">Cum afli orele suplimentare</h2>

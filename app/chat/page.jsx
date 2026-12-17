@@ -6,7 +6,7 @@ import { pageMeta } from "@/lib/seo";
 const P = {
   slug: "chat",
   crumb: "Chat",
-  title: "Chat pentru polițiști, jandarmi și pompieri | JAC",
+  title: "Chat pentru polițiști, jandarmi, pompieri, ANP și MApN | JAC",
   description: "Chatul din aplicația JAC: un canal național, canalul armei și al județului tău, chat de echipaj, mesaje private, Speța zilei și anunțuri de mutare între colegi din MAI.",
 };
 export const metadata = pageMeta(P);
@@ -40,10 +40,10 @@ export default function ChatPage() {
           rows={[
             ["#Toți", "Discuții între toate armele, din toată țara", "Toți colegii din chat"],
             ["Canalul armei", "Poliție, Frontieră, Jandarmerie, ISU, ANP, MApN și celelalte", "Cei care au ales aceeași armă"],
-            ["Canalul județului", "Ce e de vorbit local", "Cei care au ales același județ"],
+            ["Canalul județului", "Discuții din județul tău", "Cei care au ales același județ"],
             ["Echipajul", "Tu și colegii de tură", "Doar membrii echipajului"],
             ["Mesaje private", "Conversații unu la unu", "Doar voi doi"],
-            ["Speța zilei", "O situație din teren, la care răspunzi cum ai proceda", "Speța o văd toți; răspunsul tău nu e public"],
+            ["Speța zilei", "O situație din teren: spui cum ai proceda", "Speța o văd toți; răspunsul tău nu e public"],
             ["Mutări", "Anunțuri de mutare și colegi la schimb", "Toți colegii din chat"],
           ]}
         />

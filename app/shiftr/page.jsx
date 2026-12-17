@@ -8,7 +8,7 @@ import PageEffects from "@/components/PageEffects";
 import { Stage, Chip, MainCta, CtaBand } from "@/components/ui";
 
 export const metadata = {
-  title: "Planificator de ture: normă și ore suplimentare | ÎnGrafic, JAC",
+  title: "Aplicație de ture: normă și ore suplimentare | ÎnGrafic, JAC",
   description: "Planificatorul de ture ÎnGrafic din JAC: programul generat (12/24, 12/48, 24/72), widgeturi, alarme de tură, norma lunii cu sărbătorile legale, orele suplimentare și soldul calculate automat, raportul PDF lunar. Datele rămân pe telefon.",
   alternates: { canonical: "https://aplicatiajac.ro/shiftr/" },
   openGraph: { title: "ÎnGrafic în JAC: norma și orele suplimentare, calculate", url: "https://aplicatiajac.ro/shiftr/", siteName: "JAC", locale: "ro_RO", type: "website", images: [{ url: "https://aplicatiajac.ro/assets/img/og-jac-2026-11.jpg", width: 1200, height: 630 }] },
@@ -16,7 +16,7 @@ export const metadata = {
 
 const TYPES = [
   ["Z", "Zi", "#2F6BFF", "tura de zi"], ["N", "Noapte", "#F08A5D", "tura de noapte"], ["S1", "Schimbul 1", "#7FA6FF", "program în schimburi"], ["S2", "Schimbul 2", "#8B5CF6", "program în schimburi"],
-  ["S3", "Schimbul 3", "#38BDF8", "program în schimburi"], ["C", "Concediu", "#E8B54A", "concediul și medicalul se calculează singure"], ["R", "Recuperare", "#69BFAE", "scade din soldul de ore suplimentare"], ["L", "Liber", "#8B97A1", "nu adaugă ore lucrate"],
+  ["S3", "Schimbul 3", "#38BDF8", "program în schimburi"], ["C", "Concediu", "#E8B54A", "concediul și medicalul se calculează automat"], ["R", "Recuperare", "#69BFAE", "scade din soldul de ore suplimentare"], ["L", "Liber", "#8B97A1", "nu adaugă ore lucrate"],
 ];
 
 const ROWS = [
@@ -39,9 +39,9 @@ const ROWS = [
 const NEW = [
   ["Generează programul", "12/24 – 12/48, 12/24, 12/48, 24/72 sau o secvență a ta, pus până la sfârșitul anului. Zilele deja completate rămân, iar „Anulează” îl scoate."],
   ["Widgeturi pe ecran", "„Programul tău” cu azi, mâine și săptămâna; „Luna” cu tura din fiecare zi și orele față de normă; „Luna” mică și „Azi” pe un rând, pentru ecranele pline."],
-  ["Alarme de tură", "O notificare înainte de fiecare tură, la ora aleasă de tine, după cât timp îți trebuie să te pregătești."],
+  ["Alarme de tură", "O notificare înainte de fiecare tură, cu cât timp înainte alegi tu."],
   ["Două ture într-o zi", "A doua tură se alege din șabloane, orele se adună, iar calendarul și widgeturile arată ziua în două culori."],
-  ["Calendare suplimentare", "Creșă, sală sau orice altceva, fiecare cu numele și culoarea lui, alături de ture. Fără să atingă norma sau soldul."],
+  ["Calendare suplimentare", "Creșă, sală sau orice altceva, fiecare cu numele și culoarea lui, alături de ture. Nu schimbă norma sau soldul."],
   ["Ștergere pe perioadă", "Zi cu zi, toată luna, ultimul program generat sau un interval ales, cu numărul de ture confirmat și „Anulează”."],
   ["Șabloanele, în ordinea ta", "Le muți prin tragere sau din meniu; tura nouă apare prima."],
   ["Luna ca imagine", "Pe lângă PDF-ul lunar, luna se trimite ca imagine, iar raportul anual are același stil."],
@@ -54,13 +54,13 @@ export default function InGraficPage() {
     <>
       <SiteHeader current="shiftr" />
       <main id="continut">
-        <JsonLd data={{ "@context": "https://schema.org", ...crumbsLd("shiftr", "ÎnGrafic") }} />
+        <JsonLd data={{ "@context": "https://schema.org", ...crumbsLd("shiftr", "Ture (ÎnGrafic)") }} />
         <section className="phero">
           <div className="wrap split">
             <div className="copy">
-              <ol className="crumbs" aria-label="Unde ești"><li><Link href="/">Acasă</Link></li><li aria-current="page">ÎnGrafic</li></ol>
+              <ol className="crumbs" aria-label="Unde ești"><li><Link href="/">Acasă</Link></li><li aria-current="page">Ture (ÎnGrafic)</li></ol>
               <p className="eyebrow" data-r="">ÎnGrafic · planificatorul de ture</p>
-              <h1 className="h1" data-r="">Orele se calculează <span className="soft">singure.</span></h1>
+              <h1 className="h1" data-r="">Turele notate, <span className="soft">orele calculate.</span></h1>
               <p className="lead" data-r="">Notezi turele, iar ÎnGrafic calculează norma, orele suplimentare și soldul după recuperări. Datele rămân pe telefon.</p>
               <div className="btns" data-r=""><MainCta /><a className="btn btn--glass" href="#calcul">Cum calculează</a></div>
               <p className="fine" data-r="">ÎnGrafic e și aplicație separată, pentru oricine lucrează în ture. <a href="/ingrafic/">Vezi aplicația ÎnGrafic →</a></p>
@@ -84,7 +84,7 @@ export default function InGraficPage() {
           <div className="wrap">
             <div className="sec__head">
               <p className="eyebrow" data-r="">Turele</p>
-              <h2 id="types-title" className="h2" data-r="">Orice program, o literă.</h2>
+              <h2 id="types-title" className="h2" data-r="">Fiecare tură, cu litera ei.</h2>
               <p className="lead" data-r="">Zi, noapte, cele trei schimburi, concediu, recuperare, liber și misiuni speciale. Șabloanele (ex. Zi 06:00–18:00, Noapte 18:00–06:00) se aplică dintr-o atingere, iar o zi poate avea și program fracționat, în două intervale.</p>
             </div>
             <ul className="mods" style={{ marginTop: 0 }}>
@@ -102,7 +102,7 @@ export default function InGraficPage() {
           <div className="wrap">
             <div className="sec__head">
               <p className="eyebrow" data-r="">Nou în ÎnGrafic</p>
-              <h2 id="new-title" className="h2" data-r="">Programul se scrie singur. <span className="soft">Și se vede de pe ecran.</span></h2>
+              <h2 id="new-title" className="h2" data-r="">Programul, completat automat. <span className="soft">Îl vezi pe ecranul telefonului.</span></h2>
               <p className="lead" data-r="">Alegi tiparul, iar ÎnGrafic pune turele până la sfârșitul anului. Turele de azi și de mâine apar pe ecranul telefonului, iar înainte de fiecare tură primești o notificare.</p>
             </div>
             <ul className="tiles tiles--4">
@@ -118,12 +118,12 @@ export default function InGraficPage() {
           <div className="wrap split split--flip">
             <div className="copy">
               <p className="eyebrow" data-r="">Calculele</p>
-              <h2 id="calc-title" className="h2" data-r="">Normă, peste normă, <span className="soft">sold.</span></h2>
+              <h2 id="calc-title" className="h2" data-r="">Norma, orele suplimentare, <span className="soft">soldul.</span></h2>
               <ol className="formula" style={{ marginTop: 28 }}>
                 <li className="glass" data-r=""><b>Norma lunii</b><span><code>zile lucrătoare × 8h</code> minus sărbătorile legale. În noiembrie 2026: <code>21 × 8h − 1 sărbătoare = 160h</code>.</span></li>
-                <li className="glass" data-r="" style={{ "--d": 1 }}><b>Orele suplimentare</b><span>Se calculează singure: <code>ore lucrate − normă</code>.</span></li>
-                <li className="glass" data-r="" style={{ "--d": 2 }}><b>Concediile și medicalele</b><span>Fără bătăi de cap cu calcularea lor: ÎnGrafic le calculează singur în normă, inclusiv când cad în weekend sau de sărbători.</span></li>
-                <li className="glass" data-r="" style={{ "--d": 3 }}><b>Soldul</b><span>Scade cu recuperările acordate: <code>sold = peste normă − recuperări</code>. Recuperarea se socotește și când cade sâmbătă, duminică sau de sărbători.</span></li>
+                <li className="glass" data-r="" style={{ "--d": 1 }}><b>Orele suplimentare</b><span>Se calculează automat: <code>ore lucrate − normă</code>.</span></li>
+                <li className="glass" data-r="" style={{ "--d": 2 }}><b>Concediile și medicalele</b><span>ÎnGrafic le ia în calcul automat la normă, inclusiv când cad în weekend sau de sărbători.</span></li>
+                <li className="glass" data-r="" style={{ "--d": 3 }}><b>Soldul</b><span>Scade cu recuperările acordate: <code>sold = peste normă − recuperări</code>. Recuperarea se calculează și când cade sâmbătă, duminică sau de sărbători.</span></li>
                 <li className="glass" data-r="" style={{ "--d": 4 }}><b>Ore din altă aplicație</b><span>Orele aduse din altă evidență se adaugă manual, cu butonul „+” de lângă sold.</span></li>
               </ol>
             </div>
@@ -167,7 +167,7 @@ export default function InGraficPage() {
             <div className="copy">
               <p className="eyebrow" data-r="">Soldul, explicat</p>
               <h2 id="sold-title" className="h2" data-r="">Știi de unde vine <span className="soft">fiecare oră.</span></h2>
-              <p className="lead" data-r="">„Cum se calculează soldul” arată pe pași regula din Codul muncii: ce lucrezi peste normă intră în sold, se recuperează în 90 de zile cu timp liber plătit, iar ce nu recuperezi se plătește cu spor. Plus soldul tău, lună cu lună, și următorul termen de recuperare. La „Ore de recuperat” intră doar orele din ultimele 90 de zile; cele mai vechi apar separat, cu roșu, de solicitat în scris.</p>
+              <p className="lead" data-r="">„Cum se calculează soldul” explică pas cu pas regula din Codul muncii: ce lucrezi peste normă intră în sold, se recuperează în 90 de zile cu timp liber plătit, iar ce nu recuperezi se plătește cu spor. Plus soldul tău, lună cu lună, și următorul termen de recuperare. La „Ore de recuperat” intră doar orele din ultimele 90 de zile; cele mai vechi apar separat, cu roșu, de solicitat în scris.</p>
               <ul className="checks" data-r="">
                 <li><b>Art. 120–123 Codul muncii,</b> aplicate pe turele tale.</li>
                 <li><b>Termenul de 90 de zile</b> pentru fiecare oră, nu pentru toată luna.</li>
@@ -191,7 +191,7 @@ export default function InGraficPage() {
               <p className="lead" data-r="">Calendarul și orele lucrate față de normă sunt gratuite pentru toată lumea. Soldul de ore suplimentare și ce îl modifică sunt în PRO, gratuit pentru Fondatori: intră cu Google până pe 15 ianuarie 2027.</p>
               <ul className="checks" data-r="">
                 <li><b>Datele rămân pe telefon.</b> Nimeni de la JAC nu îți vede turele.</li>
-                <li><b>Partajezi calendarul</b> cu colegii, când vrei tu.</li>
+                <li><b>Partajezi calendarul</b> cu colegii doar când vrei tu.</li>
               </ul>
             </div>
             <div data-r="">
@@ -212,7 +212,7 @@ export default function InGraficPage() {
           </div>
         </section>
 
-        <CtaBand title="Fără bătăi de cap la calculatul orelor lucrate." />
+        <CtaBand title="Orele tale, mereu la zi." />
       </main>
       <SiteFooter />
       <PageEffects page="shiftr" />

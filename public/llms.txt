@@ -14,10 +14,10 @@
 - [Punctul-amendă](https://aplicatiajac.ro/punct-amenda/): valoarea și amenzile rutiere pe clase
 - [Plata amenzii în 15 zile](https://aplicatiajac.ro/plata-amenda-15-zile/): jumătate din minim
 - [Concursul de contravenții](https://aplicatiajac.ro/concurs-contraventii/): cum se cumulează amenzile
-- [Regim rutier](https://aplicatiajac.ro/legislatie-rutiera/)
+- [Amenzi rutiere](https://aplicatiajac.ro/legislatie-rutiera/)
 - [Legi speciale](https://aplicatiajac.ro/legi-speciale/)
-- [Penal și CPP](https://aplicatiajac.ro/legislatie-penala/)
-- [Ghiduri vizuale](https://aplicatiajac.ro/ghiduri-vizuale/)
+- [Codul penal și CPP](https://aplicatiajac.ro/legislatie-penala/)
+- [Ghiduri cu poze](https://aplicatiajac.ro/ghiduri-vizuale/)
 - [Planificatorul de ture ÎnGrafic](https://aplicatiajac.ro/shiftr/)
 
 ## Descărcare

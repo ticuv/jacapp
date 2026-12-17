@@ -1,13 +1,14 @@
 import Link from "next/link";
 import SiteHeader from "@/components/SiteHeader";
 import { JsonLd } from "@/components/Article";
+import Gallery from "@/components/Gallery";
 import { crumbsLd } from "@/lib/seo";
 import SiteFooter from "@/components/SiteFooter";
 import PageEffects from "@/components/PageEffects";
 import { Stage, Chip, Phone, MainCta, CtaBand } from "@/components/ui";
 
 export const metadata = {
-  title: "12 ghiduri vizuale pentru teren: drone, droguri, arme, adunări | JAC",
+  title: "Ghiduri cu poze: droguri, arme, drone, pirotehnice | JAC",
   description: "12 ghiduri vizuale în JAC, cu fotografii de identificare: drone, droguri, pirotehnice, stadion, fumat, câini periculoși, adunări publice, arme, pescuit, vânătoare, material lemnos și trotinete. Ce faci pas cu pas, ce verifici, ce soliciți și cum încadrezi, cu articolul exact.",
   alternates: { canonical: "https://aplicatiajac.ro/ghiduri-vizuale/" },
   openGraph: { title: "Ghiduri vizuale în JAC: pas cu pas, cu poze", url: "https://aplicatiajac.ro/ghiduri-vizuale/", siteName: "JAC", locale: "ro_RO", type: "website", images: [{ url: "https://aplicatiajac.ro/assets/img/og-jac-2026-11.jpg", width: 1200, height: 630 }] },
@@ -24,32 +25,32 @@ const GUIDES = [
   },
   {
     id: "droguri", tag: "Droguri", law: "Legea 143/2000 · Legea 194/2011 · C.pr.pen.", shot: "app-ghid-droguri", back: "app-ghid-droguri-teren", backAlt: "Ghidul Droguri din JAC, tab-ul Pe teren: pașii numerotați, de la observare și înregistrare la ridicarea probelor.",
-    t: "Droguri, cu modelul de PV.",
+    t: "Droguri: recunoaștere și încadrare.",
     p: "10 substanțe, fiecare cu două fotografii, în forme diferite. Pentru fiecare: cum arată, dacă e drog de risc sau de mare risc, consum sau trafic, siguranța agentului și un model de descriere pentru procesul-verbal.",
-    list: ["Tab-urile Teren, Tipuri, Încadrare, Siguranță, Pedepse", "Drog de risc sau de mare risc, consum sau trafic", "Model de descriere a probei „în procesul-verbal”", "Siguranța agentului la contact"],
+    list: ["Secțiunile Teren, Tipuri, Încadrare, Siguranță, Pedepse", "Drog de risc sau de mare risc, consum sau trafic", "Model de descriere a probei „în procesul-verbal”", "Siguranța agentului la contact"],
     alt: "Ghidul Droguri din JAC, tab-ul Tipuri de droguri: fișa Cannabis cu fotografia probei, ce găsești de obicei (pungi zip-lock, râșniță, foițe) și secțiunea „În procesul-verbal”, cu modelul de descriere al probei ridicate și sigilate.",
     chips: [["tl", "", "Substanțe", "10 · câte 2 poze"], ["br", "blue", "Model", "În procesul-verbal"]],
   },
   {
     id: "pirotehnice", tag: "Pirotehnice", law: "Legea 126/1995 · HG 1102/2014", shot: "app-ghid-pirotehnice",
     t: "Pirotehnice, după etichetă.",
-    p: "Categoriile F1–F4, T1–T2 și P1–P2, ce are voie publicul, orele și distanțele interzise, cine constată și plata a jumătate din amendă în 15 zile.",
+    p: "Categoriile F1–F4, T1–T2 și P1–P2, ce are voie publicul, orele și distanțele interzise, cine constată și plata a jumătate din minim în 15 zile.",
     list: ["Pe teren: citești eticheta și categoria", "F1 permis publicului, de la 16 ani; restul doar pirotehnicienilor", "Unde și când e interzis", "Sancțiuni și plata în 15 zile"],
     alt: "Ghidul Pirotehnice din JAC, tab-ul Categorii: categoria F1, permisă publicului de la 16 ani, cu fotografia a patru articole numerotate (artificii de tort, steluțe, pocnitori) și regimul de vânzare din art. 37 alin. (1) din Legea 126/1995.",
     chips: [["tl", "blue", "Categoria", "F1 · de la 16 ani"], ["br", "", "Categorii", "F1–F4 · T · P"]],
   },
   {
     id: "stadion", tag: "Stadion", law: "Legea 4/2008 · Legea 61/1991", shot: "app-ghid-stadion", back: "app-ghid-stadion-pasi", backAlt: "Ghidul Stadion din JAC, tab-ul La poartă: pașii numerotați, de la controlul la intrare făcut de stewarzi la legitimare și verificarea interdicției de acces, fiecare cu articolul din Legea 4/2008.",
-    t: "Stadion: ce nu intră în arenă.",
-    p: "Obiectele interzise la intrare, cu fotografii, interdicțiile spectatorilor pe trepte de amendă și interdicția de acces. Plus pașii de la poartă: controlul stewarzilor, cine nu intră, legitimarea.",
+    t: "Stadion: ce este interzis la intrare.",
+    p: "Obiectele interzise la intrare, cu fotografii, interdicțiile spectatorilor pe trepte de amendă și interdicția de acces. Plus pașii de la poartă: controlul stewarzilor, cine nu are acces, legitimarea.",
     list: ["La poartă: controlul la intrare, în 8 pași", "Obiecte interzise, cu fotografii", "Interdicțiile spectatorilor, pe trepte de amendă", "Interdicția de acces"],
     alt: "Ghidul Stadion din JAC, tab-ul Obiecte interzise: cardul „Interzis la intrare” cu fotografia unor facle, petarde și artificii numerotate și ce trebuie reținut despre ascunderea lor și spectacolul pirotehnic al organizatorului.",
     chips: [["tl", "red", "Interzis la intrare", "Pirotehnice"], ["br", "", "La poartă", "8 pași"]],
   },
   {
     id: "caini", tag: "Câini periculoși", law: "OUG 55/2002", shot: "app-ghid-caini", back: "app-ghid-caini-2", backAlt: "Ghidul Câini periculoși din JAC, tab-ul Control pe teren: situația „Câine din listă, la plimbare” în cinci pași, fiecare cu articolul din OUG 55/2002, și concluzia — fără botniță sau lesă, 1.500–3.000 lei.",
-    t: "Câini periculoși: rase, acte, agresivi.",
-    p: "Catalog vizual pe cele două categorii din OUG 55/2002 — 3 rase în categoria I și 9 în categoria a II-a, cu portret, gabarit și trăsături — plus ce faci pe teren: situații reale pas cu pas, ce dovedește fiecare act arătat de proprietar, cum judeci un metis și regimul câinelui agresiv, de orice rasă.",
+    t: "Câini periculoși: rase, acte, sancțiuni.",
+    p: "Catalog vizual pe cele două categorii din OUG 55/2002 — 3 rase în categoria I și 9 în categoria a II-a, cu portret, gabarit și trăsături — plus ce faci pe teren: situații reale pas cu pas, ce dovedește fiecare act arătat de proprietar, cum procedezi cu un metis și regimul câinelui agresiv, de orice rasă.",
     list: ["Control pe teren: câine din listă, „e metis”, a mușcat, lăsat liber, lupte", "Acte: pedigree FCI și adeverința AChR dovedesc rasa; carnetul nu", "Câini agresivi (art. 2): orice rasă, cu botniță, lesă și plăcuță", "Fișa completă a sancțiunilor, art. 18–19 și infracțiunile art. 12–14"],
     alt: "Catalogul vizual Câini periculoși din JAC (OUG 55/2002): portretul din profil și din față al unui Pit Bull, categoria I, cu gabaritul și trăsăturile de recunoaștere; deasupra, sancțiunile categoriei și butonul spre controlul pe teren.",
     chips: [["tl", "red", "Categoria I", "Pit Bull"], ["br", "", "Rase", "3 + 9"]],
@@ -80,14 +81,14 @@ export default function GhiduriPage() {
     <>
       <SiteHeader current="ghiduri-vizuale" />
       <main id="continut">
-        <JsonLd data={{ "@context": "https://schema.org", ...crumbsLd("ghiduri-vizuale", "Ghiduri vizuale") }} />
+        <JsonLd data={{ "@context": "https://schema.org", ...crumbsLd("ghiduri-vizuale", "Ghiduri cu poze") }} />
         <section className="phero">
           <div className="wrap split">
             <div className="copy">
-              <ol className="crumbs" aria-label="Unde ești"><li><Link href="/">Acasă</Link></li><li aria-current="page">Ghiduri vizuale</li></ol>
+              <ol className="crumbs" aria-label="Unde ești"><li><Link href="/">Acasă</Link></li><li aria-current="page">Ghiduri cu poze</li></ol>
               <p className="eyebrow" data-r="">Nou · 12 ghiduri vizuale</p>
-              <h1 className="h1" data-r="">Pas cu pas. <span className="blue">Cu poze.</span></h1>
-              <p className="lead" data-r="">Ce faci pas cu pas, ce verifici, ce ceri și cum încadrezi, cu fotografii de identificare. Ghidurile apar ca buton în legea respectivă și merg fără semnal.</p>
+              <h1 className="h1" data-r="">Pas cu pas, <span className="blue">cu fotografii.</span></h1>
+              <p className="lead" data-r="">Ce verifici, ce documente ceri și cum încadrezi fapta, cu fotografii de identificare. Deschizi ghidul direct din legea respectivă, și fără semnal.</p>
               <div className="btns" data-r=""><MainCta /><a className="btn btn--glass" href="#drone">Vezi ghidurile</a></div>
               <ul className="tags" style={{ marginTop: 28 }} aria-label="Ghidurile">
                 {["Drone", "Droguri", "Pirotehnice", "Stadion", "Fumat", "Câini periculoși", "Adunări publice", "Arme", "Pescuit", "Vânătoare", "Material lemnos", "Trotinete"].map((t) => <li key={t}>{t}</li>)}
@@ -106,6 +107,8 @@ export default function GhiduriPage() {
             </Stage>
           </div>
         </section>
+
+        <Gallery title="Recunoști din fotografii." lead="Câteva fotografii din ghiduri, fiecare cu încadrarea ei în lege. Glisează ca să le vezi pe toate." />
 
         {GUIDES.map((g, i) => (
           <section key={g.id} className="sec sec--tight" id={g.id} aria-labelledby={`${g.id}-title`}>
@@ -130,7 +133,7 @@ export default function GhiduriPage() {
             <div className="sec__head">
               <p className="eyebrow" data-r="">Nou · încă 6 ghiduri</p>
               <h2 id="new-title" className="h2" data-r="">Adunări, arme, pescuit, <span className="soft">vânătoare, lemn, trotinete.</span></h2>
-              <p className="lead" data-r="">Același format: pe teren pas cu pas, cu articolul exact la fiecare pas, ce soliciți, fotografii de identificare și sancțiunile. În toate cele 12, atingi un articol citat și se deschide textul lui integral; Back te întoarce în ghid.</p>
+              <p className="lead" data-r="">Au aceeași structură: pașii de urmat pe teren, cu articolul la fiecare pas, documentele pe care le ceri, fotografii de identificare și sancțiunile. În toate cele 12 ghiduri, apeși pe un articol citat și îi citești textul integral.</p>
             </div>
             <ul className="gcards">
               {MORE.map((g, i) => (
@@ -150,7 +153,7 @@ export default function GhiduriPage() {
         <section className="sec sec--tight" aria-labelledby="more-title">
           <div className="wrap">
             <div className="sec__head">
-              <p className="eyebrow" data-r="">Și încă unul</p>
+              <p className="eyebrow" data-r="">Ghidul gratuit</p>
               <h2 id="more-title" className="h2" data-r="">Fumat și tutun încălzit.</h2>
             </div>
             <div className="split">
@@ -169,7 +172,7 @@ export default function GhiduriPage() {
           </div>
         </section>
 
-        <CtaBand title="Ghidul potrivit, la momentul potrivit." />
+        <CtaBand title="Toate ghidurile, pe telefon." />
       </main>
       <SiteFooter />
       <PageEffects page="ghiduri-vizuale" />

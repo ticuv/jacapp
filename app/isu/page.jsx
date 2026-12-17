@@ -36,7 +36,7 @@ export default function IsuPage() {
         ["OUG 21/2004 privind managementul situațiilor de urgență", `${PORTAL}51410`],
         ["Legea 59/2016 privind accidentele majore (Seveso)", `${PORTAL}177654`],
       ]}
-      cta="Amenda corectă, din telefon."
+      cta="Faptele și amenzile, pe telefon."
     >
       <section aria-labelledby="acte">
         <h2 id="acte">Ce acte ai în aplicație</h2>
@@ -70,7 +70,7 @@ export default function IsuPage() {
         <p><Link className="link-arrow" href="/plata-amenda-15-zile/">Cum se plătește jumătate din minim, în 15 zile</Link></p>
       </section>
       <section aria-labelledby="restul">
-        <h2 id="restul">Și restul zilei de serviciu</h2>
+        <h2 id="restul">Ture, chat și mutări</h2>
         <ul className="checks">
           <li><b>Turele, calculate:</b> 24/72, 12/24 cu 12/48 sau tiparul tău, cu norma și orele suplimentare.</li>
           <li><b>Canalul #ISU din chat</b>, cu colegi din toată țara.</li>

@@ -7,17 +7,20 @@ import PageEffects from "@/components/PageEffects";
 import { Stage, Chip, MainCta, CtaBand, Disclaimer } from "@/components/ui";
 
 export const metadata = {
-  title: "Ghid operativ: 15 capitole, spețe și tipizate | JAC",
-  description: "Ghidul operativ din JAC, offline: 15 capitole de la regimul contravenției la mandatele de aducere, spețe cu documentele care se întocmesc și catalogul de tipizate, cu procese-verbale model completate pe spețe fictive și formularele goale.",
+  title: "Ghid operativ: spețe și procese-verbale model | JAC",
+  description: "Ghidul operativ din JAC, offline: 21 de capitole de la regimul contravenției la mandatele de aducere, spețe cu documentele care se întocmesc și catalogul de tipizate, cu procese-verbale model completate pe spețe fictive și formularele goale.",
   alternates: { canonical: "https://aplicatiajac.ro/ghid-operativ/" },
-  openGraph: { title: "Ghid operativ în JAC: 15 capitole, spețe și tipizate", url: "https://aplicatiajac.ro/ghid-operativ/", siteName: "JAC", locale: "ro_RO", type: "website", images: [{ url: "https://aplicatiajac.ro/assets/img/og-jac-2026-11.jpg", width: 1200, height: 630 }] },
+  openGraph: { title: "Ghid operativ în JAC: 21 de capitole, spețe și tipizate", url: "https://aplicatiajac.ro/ghid-operativ/", siteName: "JAC", locale: "ro_RO", type: "website", images: [{ url: "https://aplicatiajac.ro/assets/img/og-jac-2026-11.jpg", width: 1200, height: 630 }] },
 };
 
 const CHAPTERS = [
+  "Catalogul de tipizate, completate și necompletate",
   "Regimul contravenției (OG 2/2001)", "Infracțiunea (Codul penal și CPP)", "Ordinea și liniștea publică (Legea 61/1991)",
   "Adunările publice (Legea 60/1991)", "Violența în sport (Legea 4/2008)", "Activitățile de picnic (Legea 54/2012)",
   "Pescuit și vânătoare", "Regimul silvic", "Câini periculoși", "Protecția mediului", "Paza obiectivelor",
   "Materii explozive", "Tutun", "Droguri", "Mandatele de aducere",
+  "Internarea nevoluntară (Legea 487/2002)", "Filmarea în instituțiile publice", "Uzul de armă (Legea 17/1996 și Legea 218/2002)",
+  "SIS: consultare și semnalări", "Legitimarea, controlul corporal și conducerea la sediu",
 ];
 
 export default function GhidOperativPage() {
@@ -32,15 +35,15 @@ export default function GhidOperativPage() {
               <ol className="crumbs" aria-label="Unde ești"><li><Link href="/">Acasă</Link></li><li aria-current="page">Ghid operativ</li></ol>
               <p className="eyebrow" data-r="">Ghid operativ · offline · actualizat 2026</p>
               <h1 className="h1" data-r="">Speța, documentele, <span className="soft">tipizatul.</span></h1>
-              <p className="lead" data-r="">15 capitole cu spețe pe fiecare, documentele care se întocmesc și un catalog cu procese-verbale model completate pe spețe fictive, lângă formularele goale.</p>
-              <div className="btns" data-r=""><MainCta /><a className="btn btn--glass" href="#capitole">Cele 15 capitole</a></div>
+              <p className="lead" data-r="">21 de capitole cu spețe, documentele care se întocmesc și un catalog cu procese-verbale model completate pe spețe fictive, lângă formularele goale.</p>
+              <div className="btns" data-r=""><MainCta /><a className="btn btn--glass" href="#capitole">Cele 21 de capitole</a></div>
             </div>
             <Stage
               front="app-ghid-capitole"
               priority
-              frontAlt="Ghidul operativ din JAC, actualizat 2026: catalogul de tipizate completate și necompletate, apoi capitolele Regimul contravenției (OG 2/2001), Infracțiunea, Legea 61/1991, Legea 60/1991, Legea 4/2008, Legea 54/2012, pescuit și vânătoare și regimul silvic."
+              frontAlt="Ghidul operativ din JAC, 21 de capitole, actualizat 2026: „Cum folosești JAC”, catalogul de tipizate completate și necompletate, apoi Regimul contravenției (OG 2/2001), Infracțiunea, Legea 61/1991, Legea 60/1991, Legea 4/2008 și Legea 54/2012."
             >
-              <Chip pos="tl" tone="blue" k="Ghid operativ">15 capitole</Chip>
+              <Chip pos="tl" tone="blue" k="Ghid operativ">21 de capitole</Chip>
               <Chip pos="br" k="Catalog">Tipizate</Chip>
             </Stage>
           </div>
@@ -50,7 +53,7 @@ export default function GhidOperativPage() {
           <div className="wrap">
             <div className="sec__head">
               <p className="eyebrow" data-r="">Capitolele</p>
-              <h2 id="cap-title" className="h2" data-r="">De la contravenție <span className="soft">la mandatul de aducere.</span></h2>
+              <h2 id="cap-title" className="h2" data-r="">De la contravenție <span className="soft">la uzul de armă.</span></h2>
             </div>
             <ol className="chaplist" data-r="">
               {CHAPTERS.map((c) => <li key={c}>{c}</li>)}
@@ -62,8 +65,8 @@ export default function GhidOperativPage() {
           <div className="wrap split">
             <div className="copy">
               <p className="eyebrow" data-r="">Catalogul de tipizate</p>
-              <h2 id="pv-title" className="h2" data-r="">Gol sau completat? <span className="soft">Trage linia.</span></h2>
-              <p className="lead" data-r="">Fiecare tipizat are alături modelul completat pe o speță fictivă. Sus, exemplul completat. Jos, formularul gol.</p>
+              <h2 id="pv-title" className="h2" data-r="">Modelul completat, <span className="soft">lângă formularul gol.</span></h2>
+              <p className="lead" data-r="">Fiecare tipizat are un model completat pe o speță fictivă. Trage linia ca să le compari: sus e modelul, jos formularul gol.</p>
               <ul className="checks" data-r="">
                 <li><b>Spețe pe fiecare capitol</b>, cu documentele care se întocmesc.</li>
                 <li><b>Procese-verbale model</b> completate pe spețe fictive.</li>
@@ -87,7 +90,7 @@ export default function GhidOperativPage() {
           <div className="wrap" style={{ marginTop: 40 }} data-r=""><Disclaimer /></div>
         </section>
 
-        <CtaBand title="Ghidul operativ, fără semnal." />
+        <CtaBand title="Ghidul operativ, și fără semnal." />
       </main>
       <SiteFooter />
       <PageEffects page="ghid-operativ" />

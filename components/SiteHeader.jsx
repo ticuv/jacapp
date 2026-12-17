@@ -1,32 +1,34 @@
 import Link from "next/link";
 import { PLAY_URL } from "@/components/ui";
 
-// One list drives the desktop links, the phone menu and the footer, so all three share the same order.
+// These groups drive the desktop bar, the phone menu and the footer, so all three share the same names and order.
+const UNITS = [
+  { key: "isu", href: "/isu/", label: "ISU" },
+  { key: "penitenciare", href: "/penitenciare/", label: "Penitenciare (ANP)" },
+  { key: "mapn", href: "/mapn/", label: "Armată (MApN)" },
+];
 const PAGES = [
-  { key: "legislatie-rutiera", href: "/legislatie-rutiera/", label: "Regim rutier" },
+  { key: "legislatie-rutiera", href: "/legislatie-rutiera/", label: "Amenzi rutiere" },
   { key: "legi-speciale", href: "/legi-speciale/", label: "Legi speciale" },
-  { key: "ghiduri-vizuale", href: "/ghiduri-vizuale/", label: "Ghiduri vizuale" },
-  { key: "shiftr", href: "/shiftr/", label: "ÎnGrafic" },
-  { key: "mutari-mai", href: "/mutari-mai/", label: "Mutări MAI" },
-  { key: "chat", href: "/chat/", label: "Chat" },
+  { key: "legislatie-penala", href: "/legislatie-penala/", label: "Codul penal și CPP" },
   { key: "ghid-operativ", href: "/ghid-operativ/", label: "Ghid operativ" },
-  { key: "legislatie-penala", href: "/legislatie-penala/", label: "Penal și CPP" },
-  { key: "isu", href: "/isu/", label: "Pentru ISU" },
-  { key: "penitenciare", href: "/penitenciare/", label: "Pentru penitenciare" },
-  { key: "mapn", href: "/mapn/", label: "Pentru militari" },
+  { key: "ghiduri-vizuale", href: "/ghiduri-vizuale/", label: "Ghiduri cu poze" },
+  { key: "shiftr", href: "/shiftr/", label: "Ture (ÎnGrafic)" },
+  { key: "chat", href: "/chat/", label: "Chat" },
+  { key: "mutari-mai", href: "/mutari-mai/", label: "Mutări MAI" },
 ];
 // pages that each answer one question; linked from the footer, from each other and from the home page
 const GUIDES = [
   { key: "intrebari", href: "/intrebari/", label: "Întrebări și răspunsuri" },
-  { key: "mutari-mai", href: "/mutari-mai/", label: "Cum te muți în MAI" },
   { key: "program-ture", href: "/program-ture/", label: "Calculator de ture 2027" },
   { key: "norma-ore-2027", href: "/norma-ore-2027/", label: "Norma de ore 2027" },
   { key: "punct-amenda", href: "/punct-amenda/", label: "Punctul-amendă" },
   { key: "plata-amenda-15-zile", href: "/plata-amenda-15-zile/", label: "Plata amenzii în 15 zile" },
   { key: "concurs-contraventii", href: "/concurs-contraventii/", label: "Concursul de contravenții" },
 ];
-// the bar shows five; the phone menu and the footer show every page
-const NAV = ["legislatie-rutiera", "ghiduri-vizuale", "shiftr", "mutari-mai", "chat"];
+const GROUPS = [["Structura ta", UNITS], ["Ce face", PAGES], ["Răspunsuri", GUIDES]];
+// the bar shows five and the structures; the phone menu and the footer show every page
+const NAV = ["legislatie-rutiera", "legi-speciale", "shiftr", "chat", "mutari-mai"];
 const LEGAL = [
   { href: "/legal/privacy.html", label: "Confidențialitate" },
   { href: "/legal/terms.html", label: "Termeni" },
@@ -48,6 +50,7 @@ export default function SiteHeader({ current }) {
           </Link>
           <nav className="nav" aria-label="Navigare principală">
             {PAGES.filter((p) => NAV.includes(p.key)).map((p) => <Link key={p.key} href={p.href} {...here(p.key)}>{p.label}</Link>)}
+            <Link href="/#structuri" {...(UNITS.some((u) => u.key === current) ? { "aria-current": "true" } : {})}>ISU · ANP · MApN</Link>
           </nav>
           <a className="hdr__cta" href={PLAY_URL} rel="noopener" data-open-store="" aria-haspopup="dialog" aria-label="Descarcă JAC acum">
             <span className="hdr__cta-l">Descarcă acum</span><span className="hdr__cta-s" aria-hidden="true">Descarcă</span>
@@ -55,10 +58,14 @@ export default function SiteHeader({ current }) {
           <div className="mnav" data-mnav="">
             <button type="button" className="mnav__btn" aria-expanded="false" aria-controls="mnav-panel">Meniu</button>
             <nav className="mnav__panel" id="mnav-panel" aria-label="Navigare pe telefon" hidden>
-              <ul>
-                <li><Link href="/" {...here("home")}>Pagina principală</Link></li>
-                {PAGES.map((p) => <li key={p.key}><Link href={p.href} {...here(p.key)}>{p.label}</Link></li>)}
-              </ul>
+              {GROUPS.map(([name, pages]) => (
+                <div className="mnav__group" key={name}>
+                  <p className="mnav__name">{name}</p>
+                  <ul aria-label={name}>
+                    {pages.map((p) => <li key={p.key}><Link href={p.href} {...here(p.key)}>{p.label}</Link></li>)}
+                  </ul>
+                </div>
+              ))}
               <ul className="mnav__legal" aria-label="Documente">
                 {LEGAL.map((l) => <li key={l.href}><a href={l.href}>{l.label}</a></li>)}
               </ul>
@@ -70,4 +77,4 @@ export default function SiteHeader({ current }) {
   );
 }
 
-export { PAGES, GUIDES, LEGAL };
+export { GROUPS, GUIDES, LEGAL };

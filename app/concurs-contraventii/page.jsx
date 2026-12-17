@@ -29,7 +29,7 @@ export default function ConcursPage() {
         ["OG 2/2001 privind regimul juridic al contravențiilor, art. 5 alin. (7) și art. 10", `${PORTAL}307794`],
         ["OUG 195/2002 (Codul rutier), art. 98", `${PORTAL}315458`],
       ]}
-      cta="Adaugi faptele. JAC face totalul."
+      cta="Adaugi faptele. JAC calculează totalul."
     >
       <section aria-labelledby="regula">
         <h2 id="regula">Cum se calculează</h2>

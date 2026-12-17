@@ -37,7 +37,7 @@ export default function PenitenciarePage() {
         ["HG 157/2016, regulamentul Legii 254/2013", `${PORTAL}269789`],
         ["Ordinul 4.800/C/2018, siguranța locurilor de deținere", `${PORTAL}258974`],
       ]}
-      cta="Statutul tău, în buzunar."
+      cta="Statutul tău, mereu la tine."
     >
       <section aria-labelledby="fise">
         <h2 id="fise">Ce fișe ai</h2>

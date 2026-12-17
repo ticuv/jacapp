@@ -6,17 +6,19 @@ import Link from "next/link";
 import Reviews, { RatingLine } from "@/components/Reviews";
 import { JsonLd } from "@/components/Article";
 import { Phone, MainCta, PlayBanner, Stage } from "@/components/ui";
+import Gallery from "@/components/Gallery";
+import { ANSWERS } from "@/lib/answers.mjs";
 import { homeLd } from "@/lib/seo";
 
-const DESC = "Aplicația pentru polițiști, jandarmi, pompieri, penitenciare și militari: legislație offline cu peste 4.600 de fișe, amenzi calculate, planificator de ture, chat și mutări MAI. Pe Android și iPhone.";
+const DESC = "Aplicația pentru polițiști, jandarmi, pompieri, penitenciare și militari: legislație offline cu peste 5.500 de fișe, amenzi calculate, planificator de ture, chat și mutări MAI. Pe Android și iPhone.";
 
 export const metadata = {
-  title: "JAC: legislație, ture și mutări MAI, într-o singură aplicație",
+  title: "Aplicația JAC: legislație, amenzi, ture și mutări MAI",
   description: DESC,
   alternates: { canonical: "https://aplicatiajac.ro/" },
   openGraph: {
     title: "JAC – Legislație și Ture",
-    description: "Unicul instrument legislativ care le are pe toate. 36 de module, peste 4.600 de fișe, 100% offline.",
+    description: "Unicul instrument legislativ care le are pe toate. 57 de module, peste 5.500 de fișe, 100% offline. Pentru Poliție, Frontieră, Jandarmerie, ISU, ANP și MApN.",
     url: "https://aplicatiajac.ro/",
     siteName: "JAC",
     locale: "ro_RO",
@@ -27,7 +29,7 @@ export const metadata = {
 };
 
 const LD = homeLd(DESC, [
-  "Codul penal, Codul rutier și legi speciale, offline", "65 de acte normative în text integral", "Amenda și punctele calculate pe fiecare faptă",
+  "Codul penal, Codul rutier și legi speciale, offline", "122 de acte normative în text integral", "Amenda și punctele calculate pe fiecare faptă",
   "Ghiduri vizuale cu fotografii", "Planificator de ture cu normă și ore suplimentare", "Chat între colegi, pe armă și pe județ", "Anunțuri de mutare în MAI, cu potriviri",
 ]);
 
@@ -79,7 +81,7 @@ export default function HomePage() {
             </div>
           </div>
           <div className="hero__foot wrap">
-            <p className="hero__line">Cod penal, rutier, legi speciale, ghiduri și ture, offline. Plus chat și mutări între colegi.</p>
+            <p className="hero__line">Pentru Poliție, Frontieră, Jandarmerie, ISU, ANP și MApN. Legi, amenzi și ture offline, plus chat și mutări între colegi.</p>
             <MainCta className="btn" />
           </div>
         </section>
@@ -89,19 +91,19 @@ export default function HomePage() {
             <div className="chap__list">
               <article className="chap__item is-on" aria-labelledby="ch-rutier">
                 <h2 id="ch-rutier" className="chap__num"><span className="sr-only">Regim rutier: </span><span className="chap__mask"><span className="mono">216,25 lei</span></span></h2>
-                <p className="chap__text">Punctul-amendă de la 1 iulie 2026. Pe fiecare fișă din cele 10 module rutiere, încadrarea, clasa, punctele și amenda sunt deja calculate.</p>
+                <p className="chap__text">Punctul-amendă de la 1 iulie 2026. În cele 10 module rutiere, fiecare fișă are încadrarea, clasa, punctele și amenda deja calculată.</p>
                 <p className="chap__meta mono">Clasa a III-a · 6–8 puncte · 1.297,50–1.730,00 lei</p>
-                <Phone name="app-rutier-module" className="chap__phone-m" sizes="70vw" alt="Lista Regim rutier din JAC: sus, valoarea punctului-amendă de 216,25 lei, valabilă de la 1 iulie 2026; dedesubt 10 module și 1.011 fapte și proceduri, de la Codul rutier (541 de fapte) și Proceduri rutiere la Legea 38/2003, OUG 49/2019, Legea 226/2023, HG 1317/2023, OG 43/1997 și OG 37/2007." />
+                <Phone name="app-rutier-module" className="chap__phone-m" sizes="70vw" alt="Lista Regim rutier din JAC, pentru Poliția rutieră: sus, valoarea punctului-amendă de 216,25 lei, valabilă de la 1 iulie 2026, și calculatorul; dedesubt, 10 module, de la Codul rutier (553 de fapte) și Proceduri rutiere la Legea 38/2003, OUG 49/2019, Legea 226/2023, HG 1317/2023 și OG 43/1997." />
               </article>
               <article className="chap__item" aria-labelledby="ch-fise">
-                <h2 id="ch-fise" className="chap__num"><span className="sr-only">Fișe offline: </span><span className="chap__mask"><span className="mono">4.651</span></span></h2>
-                <p className="chap__text">De fișe în telefon, fără semnal: Codul penal, CPP, rutierul și 19 legi speciale. Scrii fapta și primești încadrarea exactă.</p>
-                <p className="chap__meta mono">36 de module · 65 de acte integrale</p>
-                <Phone name="app-legi-speciale" className="chap__phone-m" sizes="70vw" alt="Lista Legi speciale din JAC: 19 pachete legislative și 1.161 de fapte, de la Legea 61/1991 (ordine și liniște publică) la Domeniul silvic (170 de fapte)." />
+                <h2 id="ch-fise" className="chap__num"><span className="sr-only">Fișe offline: </span><span className="chap__mask"><span className="mono">5.543</span></span></h2>
+                <p className="chap__text">De fișe în telefon, fără semnal: Codul penal, CPP, rutierul și 37 de legi speciale. Cauți fapta și vezi încadrarea exactă.</p>
+                <p className="chap__meta mono">57 de module · 122 de acte integrale</p>
+                <Phone name="app-legi-speciale" className="chap__phone-m" sizes="70vw" alt="Lista Legi speciale din JAC, pentru profilul Poliție: 31 de legi și 1.839 de fapte, de la Legea 61/1991 (ordine și liniște publică, 44 de fapte) și Legea 60/1991 la Domeniul silvic." />
               </article>
               <article className="chap__item" aria-labelledby="ch-shiftr" data-shiftr2="" data-norm="160">
                 <h2 id="ch-shiftr" className="chap__num"><span className="sr-only">ÎnGrafic, soldul de ore suplimentare: </span><span className="chap__mask"><span className="mono" data-o="bal" aria-live="polite">+12h</span></span></h2>
-                <p className="chap__text">Notezi turele, ÎnGrafic calculează norma, orele peste normă și soldul după recuperări. Datele rămân pe telefon.</p>
+                <p className="chap__text">Notezi turele, iar ÎnGrafic calculează norma, orele peste normă și soldul după recuperări. Datele rămân pe telefon.</p>
                 <div className="calc2" role="group" aria-label="Exemplu de calcul ÎnGrafic, noiembrie 2026">
                   <div className="calc2__row"><span>Normă</span><b className="mono">160h</b></div>
                   <div className="calc2__row"><span>Lucrate</span><b className="mono" data-o="lucrate">172h</b></div>
@@ -111,10 +113,10 @@ export default function HomePage() {
                 <figure className="phone chap__phone-m shiftr-stack" data-ui=""><img className="shiftr-st is-on" data-st="a" src="/assets/img/screens/app-shiftr-a-800.webp" srcSet="/assets/img/screens/app-shiftr-a-800.webp 800w, /assets/img/screens/app-shiftr-a-1175.webp 1175w" sizes="70vw" width="1175" height="2560" alt="ÎnGrafic, noiembrie 2026: 172h lucrate din 160h normă, sold ore suplimentare +12h, acumulate +12h." loading="lazy" decoding="async" /><img className="shiftr-st" data-st="b" src="/assets/img/screens/app-shiftr-b-800.webp" srcSet="/assets/img/screens/app-shiftr-b-800.webp 800w, /assets/img/screens/app-shiftr-b-1175.webp 1175w" sizes="70vw" width="1175" height="2560" alt="ÎnGrafic, noiembrie 2026, cu tura de zi din 17 noiembrie trecută ca recuperare de 8h: 168h din 160h, sold 0h, acumulate +8h și 1 recuperare în lună −8h." loading="lazy" decoding="async" /><img className="shiftr-st" data-st="c" src="/assets/img/screens/app-shiftr-c-800.webp" srcSet="/assets/img/screens/app-shiftr-c-800.webp 800w, /assets/img/screens/app-shiftr-c-1175.webp 1175w" sizes="70vw" width="1175" height="2560" alt="ÎnGrafic, noiembrie 2026, cu o noapte în plus pe 23 noiembrie: 184h din 160h, sold +24h." loading="lazy" decoding="async" /><img className="shiftr-st" data-st="d" src="/assets/img/screens/app-shiftr-d-800.webp" srcSet="/assets/img/screens/app-shiftr-d-800.webp 800w, /assets/img/screens/app-shiftr-d-1175.webp 1175w" sizes="70vw" width="1175" height="2560" alt="ÎnGrafic, noiembrie 2026, cu o noapte în plus și o recuperare de 8h: 180h din 160h, sold +12h, acumulate +20h și 1 recuperare în lună −8h." loading="lazy" decoding="async" /></figure>
               </article>
               <article className="chap__item" aria-labelledby="ch-ghid">
-                <h2 id="ch-ghid" className="chap__num"><span className="sr-only">Ghidul operativ: </span><span className="chap__mask"><span className="mono">15 capitole</span></span></h2>
-                <p className="chap__text">Ghidul operativ, offline: spețe pe fiecare capitol, cu documentele care se întocmesc, și catalogul de procese-verbale model.</p>
+                <h2 id="ch-ghid" className="chap__num"><span className="sr-only">Ghidul operativ: </span><span className="chap__mask"><span className="mono">21</span></span></h2>
+                <p className="chap__text">De capitole în ghidul operativ, offline: spețe cu documentele care se întocmesc și catalogul de procese-verbale model.</p>
                 <p className="chap__meta mono">De la contravenție la mandatul de aducere</p>
-                <Phone name="app-ghid-capitole" className="chap__phone-m" sizes="70vw" alt="Ghidul operativ din JAC, actualizat 2026: catalogul de tipizate completate și necompletate, apoi capitolele Regimul contravenției, Infracțiunea, Legea 61/1991, Legea 60/1991, Legea 4/2008, Legea 54/2012, pescuit și vânătoare și regimul silvic." />
+                <Phone name="app-ghid-capitole" className="chap__phone-m" sizes="70vw" alt="Ghidul operativ din JAC, 21 de capitole, actualizat 2026: „Cum folosești JAC”, catalogul de tipizate completate și necompletate, apoi Regimul contravenției (OG 2/2001), Infracțiunea, Legea 61/1991, Legea 60/1991, Legea 4/2008 și Legea 54/2012." />
               </article>
             </div>
             <div className="chap__car" aria-hidden="true">
@@ -149,12 +151,30 @@ export default function HomePage() {
           </div>
         </section>
 
+        <section className="sec quick" id="structuri" aria-labelledby="str-title">
+          <div className="wrap split">
+            <div className="copy">
+              <h2 id="str-title" className="h2">Unde lucrezi? <span className="soft">Vezi legile structurii tale.</span></h2>
+              <ul className="quick__list">
+                <li><Link href="/isu/"><b>ISU</b><span>265 de fapte, cu amenda: incendii, protecție civilă, Seveso</span></Link></li>
+                <li><Link href="/penitenciare/"><b>Penitenciare (ANP)</b><span>78 de fișe: uz de armă, drepturi, pază, escortă</span></Link></li>
+                <li><Link href="/mapn/"><b>Armată (MApN)</b><span>78 de fișe: statut, uz de armă, concedii, uniformă</span></Link></li>
+                <li><Link href="/legislatie-rutiera/"><b>Poliția Rutieră</b><span>1.024 de fapte și proceduri, cu amenda și punctele</span></Link></li>
+                <li><Link href="/legi-speciale/"><b>Poliție, Frontieră, Jandarmerie</b><span>37 de legi speciale, filtrate după competența ta</span></Link></li>
+              </ul>
+            </div>
+            <Stage front="alege-structura" back="anp-acasa" backRight
+              frontAlt="Ecranul „Alege-ți structura” din JAC: Jandarmerie, Poliție – ordine publică, Poliție rutieră, Poliție de frontieră, ISU – inspecția de prevenire, Penitenciare (ANP) și Armată (MApN)."
+              backAlt="Prima pagină din JAC pentru penitenciare: Uzul de armă, Drepturi și obligații, În serviciu, apoi legile în text integral." />
+          </div>
+        </section>
+
         <Reviews />
 
         <section className="sec mut" id="mutari" aria-labelledby="mut-title">
           <div className="wrap split split--flip">
             <div className="copy">
-              <h2 id="mut-title" className="h2">Mutări MAI. <span className="soft">Îți găsești omul la schimb.</span></h2>
+              <h2 id="mut-title" className="h2">Mutări MAI. <span className="soft">Găsești colegul cu care faci schimb.</span></h2>
               <p className="lead">Spui unde ești și unde vrei să ajungi. JAC îți arată primul colegul care vrea exact invers, iar dacă acceptă, vorbiți în privat.</p>
               <ul className="checks">
                 <li><b>Poliție, Frontieră, Jandarmerie, ISU</b> și alte structuri, din toată țara.</li>
@@ -169,112 +189,16 @@ export default function HomePage() {
           </div>
         </section>
 
-        <section className="sec quick" id="structuri" aria-labelledby="str-title">
-          <div className="wrap split">
-            <div className="copy">
-              <h2 id="str-title" className="h2">Îți alegi structura. <span className="soft">Vezi doar ce e al tău.</span></h2>
-              <p className="lead">Poliție, Rutieră, Frontieră, Jandarmerie, dar și:</p>
-              <ul className="quick__list">
-                <li><Link href="/isu/"><b>ISU</b><span>265 de fapte la incendii, protecție civilă și Seveso, cu amenda</span></Link></li>
-                <li><Link href="/penitenciare/"><b>Penitenciare (ANP)</b><span>78 de fișe: uz de armă, drepturi, pază, escortă</span></Link></li>
-                <li><Link href="/mapn/"><b>Armată (MApN)</b><span>78 de fișe: statut, uz de armă, concedii, uniformă</span></Link></li>
-              </ul>
-            </div>
-            <Stage front="anp-acasa" back="isu-legi" backRight
-              frontAlt="Prima pagină din JAC pentru penitenciare: Uzul de armă, Drepturi și obligații, În serviciu, apoi legile în text integral."
-              backAlt="Legile pentru ISU în JAC: Incendii, Prevenirea incendiilor, Protecția civilă, Situații de urgență și Seveso." />
-          </div>
-        </section>
-
-        <section className="gal2" id="ghiduri" aria-labelledby="gal2-title" data-gallery="">
-          <div className="gal2__pin">
-            <div className="gal2__head wrap">
-              <h2 id="gal2-title" className="gal2__title">Ghidurile vizuale.</h2>
-              <p className="gal2__lead">Drone, droguri, pirotehnice, competiții sportive, fumat și câini periculoși: ce faci pas cu pas și cum recunoști, cu fotografii de identificare.</p>
-            </div>
-            <ul className="gal2__track" aria-label="Fotografii din ghidurile vizuale">
-              <li className="gal2__item">
-                <figure>
-                  <img src="/assets/img/ghiduri/drona_c2-1000.webp" srcSet="/assets/img/ghiduri/drona_c2-600.webp 600w, /assets/img/ghiduri/drona_c2-1000.webp 1000w" sizes="(min-width: 1024px) 90svh, 86vw" width="1000" height="622" alt="O dronă semiprofesională pliabilă, cu cameră, fotografiată pe fond negru." loading="lazy" decoding="async" />
-                  <figcaption><span className="mono">CLASA C2</span><b>Dronă semiprofesională, până la 4 kg</b><small>Ghidul Drone</small></figcaption>
-                </figure>
-              </li>
-              <li className="gal2__item">
-                <figure>
-                  <img src="/assets/img/ghiduri/drona_fpv-1000.webp" srcSet="/assets/img/ghiduri/drona_fpv-600.webp 600w, /assets/img/ghiduri/drona_fpv-1000.webp 1000w" sizes="(min-width: 1024px) 90svh, 86vw" width="1000" height="622" alt="O dronă FPV de curse, cu cadru din carbon și elice expuse, lângă ochelarii de pilotaj." loading="lazy" decoding="async" />
-                  <figcaption><span className="mono">FĂRĂ CLASĂ, CONSTRUITĂ</span><b>Dronă FPV / de curse</b><small>Ghidul Drone</small></figcaption>
-                </figure>
-              </li>
-              <li className="gal2__item">
-                <figure>
-                  <img src="/assets/img/ghiduri/drog_cannabis-1000.webp" srcSet="/assets/img/ghiduri/drog_cannabis-600.webp 600w, /assets/img/ghiduri/drog_cannabis-1000.webp 1000w" sizes="(min-width: 1024px) 90svh, 86vw" width="1000" height="622" alt="Inflorescențe uscate de cannabis într-o pungă zip-lock, lângă o râșniță și foițe, cu o riglă de scară." loading="lazy" decoding="async" />
-                  <figcaption><span className="mono">DE RISC · TABELUL III</span><b>Cannabis (marijuana, „iarbă”)</b><small>Ghidul Droguri</small></figcaption>
-                </figure>
-              </li>
-              <li className="gal2__item">
-                <figure>
-                  <img src="/assets/img/ghiduri/drog_cocaina-1000.webp" srcSet="/assets/img/ghiduri/drog_cocaina-600.webp 600w, /assets/img/ghiduri/drog_cocaina-1000.webp 1000w" sizes="(min-width: 1024px) 90svh, 86vw" width="1000" height="622" alt="Pulbere albă de cocaină în pliculețe și folie, lângă un cântar electronic de buzunar, cu o riglă de scară." loading="lazy" decoding="async" />
-                  <figcaption><span className="mono">MARE RISC · TABELUL II</span><b>Cocaină</b><small>Ghidul Droguri</small></figcaption>
-                </figure>
-              </li>
-              <li className="gal2__item">
-                <figure>
-                  <img src="/assets/img/ghiduri/drog_ecstasy-1000.webp" srcSet="/assets/img/ghiduri/drog_ecstasy-600.webp 600w, /assets/img/ghiduri/drog_ecstasy-1000.webp 1000w" sizes="(min-width: 1024px) 90svh, 86vw" width="1000" height="622" alt="Comprimate colorate, ștanțate, de tip ecstasy într-o pungă, lângă câteva capsule, cu o riglă de scară." loading="lazy" decoding="async" />
-                  <figcaption><span className="mono">MARE RISC · TABELUL I</span><b>Comprimate tip ecstasy (MDMA)</b><small>Ghidul Droguri</small></figcaption>
-                </figure>
-              </li>
-              <li className="gal2__item">
-                <figure>
-                  <img src="/assets/img/ghiduri/piro_f1-1000.webp" srcSet="/assets/img/ghiduri/piro_f1-600.webp 600w, /assets/img/ghiduri/piro_f1-1000.webp 1000w" sizes="(min-width: 1024px) 90svh, 86vw" width="1000" height="622" alt="Articole pirotehnice din categoria F1, numerotate: steluțe, artificii de tort, pocnitori." loading="lazy" decoding="async" />
-                  <figcaption><span className="mono">PERMIS PUBLICULUI · DE LA 16 ANI</span><b>Categoria F1</b><small>Ghidul Pirotehnice</small></figcaption>
-                </figure>
-              </li>
-              <li className="gal2__item">
-                <figure>
-                  <img src="/assets/img/ghiduri/piro_facle-1000.webp" srcSet="/assets/img/ghiduri/piro_facle-600.webp 600w, /assets/img/ghiduri/piro_facle-1000.webp 1000w" sizes="(min-width: 1024px) 90svh, 86vw" width="1000" height="622" alt="Facle și fumigene de semnalizare, numerotate, pe fond negru." loading="lazy" decoding="async" />
-                  <figcaption><span className="mono">INTERZIS PUBLICULUI</span><b>Facle, fumigene, semnalizare (P1, P2)</b><small>Ghidul Pirotehnice</small></figcaption>
-                </figure>
-              </li>
-              <li className="gal2__item">
-                <figure>
-                  <img src="/assets/img/ghiduri/stadion_pirotehnice-1000.webp" srcSet="/assets/img/ghiduri/stadion_pirotehnice-600.webp 600w, /assets/img/ghiduri/stadion_pirotehnice-1000.webp 1000w" sizes="(min-width: 1024px) 90svh, 86vw" width="1000" height="622" alt="Facle, o cutie fumigenă, petarde și o baterie de artificii, numerotate, cu o riglă de scară." loading="lazy" decoding="async" />
-                  <figcaption><span className="mono">INTERZIS LA INTRARE</span><b>Pirotehnice la stadion</b><small>Ghidul Stadion</small></figcaption>
-                </figure>
-              </li>
-              <li className="gal2__item">
-                <figure>
-                  <img src="/assets/img/ghiduri/pit_bull-1000.webp" srcSet="/assets/img/ghiduri/pit_bull-600.webp 600w, /assets/img/ghiduri/pit_bull-1000.webp 1000w" sizes="(min-width: 1024px) 90svh, 86vw" width="1000" height="622" alt="Portretul unui Pit Bull, din profil și din față, pe fond negru." loading="lazy" decoding="async" />
-                  <figcaption><span className="mono">CATEGORIA I · OUG 55/2002</span><b>Pit Bull (American Pit Bull Terrier)</b><small>Ghidul Câini periculoși</small></figcaption>
-                </figure>
-              </li>
-              <li className="gal2__item">
-                <figure>
-                  <img src="/assets/img/ghiduri/arma_cat_b_scurta-1000.webp" srcSet="/assets/img/ghiduri/arma_cat_b_scurta-600.webp 600w, /assets/img/ghiduri/arma_cat_b_scurta-1000.webp 1000w" sizes="(min-width: 1024px) 90svh, 86vw" width="1000" height="622" alt="Un pistol și un revolver cu tocurile lor și o cutie de cartușe, numerotate, pe fond negru." loading="lazy" decoding="async" />
-                  <figcaption><span className="mono">CATEGORIA B · LEGEA 295/2004</span><b>Pistol și revolver</b><small>Ghidul Arme</small></figcaption>
-                </figure>
-              </li>
-              <li className="gal2__item">
-                <figure>
-                  <img src="/assets/img/ghiduri/vanatoare_termoviziune-1000.webp" srcSet="/assets/img/ghiduri/vanatoare_termoviziune-600.webp 600w, /assets/img/ghiduri/vanatoare_termoviziune-1000.webp 1000w" sizes="(min-width: 1024px) 90svh, 86vw" width="1000" height="622" alt="Armă de vânătoare cu lunetă cu termoviziune, lângă imaginea termică a unui mistreț." loading="lazy" decoding="async" />
-                  <figcaption><span className="mono">METODĂ INTERZISĂ · LEGEA 407/2006</span><b>Luneta cu termoviziune</b><small>Ghidul Vânătoare</small></figcaption>
-                </figure>
-              </li>
-              <li className="gal2__item">
-                <figure>
-                  <img src="/assets/img/ghiduri/pescuit_setca-1000.webp" srcSet="/assets/img/ghiduri/pescuit_setca-600.webp 600w, /assets/img/ghiduri/pescuit_setca-1000.webp 1000w" sizes="(min-width: 1024px) 90svh, 86vw" width="1000" height="622" alt="O setcă întinsă pe fond negru, cu plute și plumbi numerotați." loading="lazy" decoding="async" />
-                  <figcaption><span className="mono">UNEALTĂ DE BRACONAJ · LEGEA 176/2024</span><b>Setca</b><small>Ghidul Pescuit</small></figcaption>
-                </figure>
-              </li>
-            </ul>
-            <p className="gal2__note wrap">Ghidurile au scop exclusiv educativ și de identificare. Fotografiile sunt ilustrații.</p>
-          </div>
-        </section>
+        <Gallery pinned title="Ghiduri cu poze." only={["drona_c2", "drog_cannabis", "piro_facle", "arma_cat_b_scurta"]}
+          lead="12 ghiduri, cu pașii de urmat pe teren și fotografii de identificare.">
+          <Link className="link-arrow" href="/ghiduri-vizuale/">Vezi toate ghidurile</Link>
+        </Gallery>
 
         <section className="sec sec--tight quick" aria-labelledby="quick-title">
           <div className="wrap">
             <h2 id="quick-title" className="h2">Răspunsuri rapide.</h2>
             <ul className="quick__list">
-              <li><Link href="/program-ture/"><b>Câte ore ies pe 12/24 cu 12/48?</b><span>Calculator de ture pentru 2027</span></Link></li>
+              <li><Link href="/program-ture/"><b>Câte ore lucrezi pe 12/24 cu 12/48?</b><span>Calculator de ture pentru 2027</span></Link></li>
               <li><Link href="/norma-ore-2027/"><b>Câte ore are fiecare lună din 2027?</b><span>Norma, cu sărbătorile scăzute</span></Link></li>
               <li><Link href="/punct-amenda/"><b>Cât este punctul-amendă?</b><span>216,25 lei și amenzile pe clase</span></Link></li>
               <li><Link href="/plata-amenda-15-zile/"><b>Cât se plătește în 15 zile?</b><span>Jumătate din minimul amenzii</span></Link></li>
@@ -284,12 +208,21 @@ export default function HomePage() {
           </div>
         </section>
 
+        <section className="sec sec--tight quick" id="despre" aria-labelledby="faq-title">
+          <div className="wrap">
+            <h2 id="faq-title" className="h2">Înainte să descarci.</h2>
+            <div className="faq2">
+              {ANSWERS.find((g) => g.id === "aplicatia").items.map(([q, a]) => <div key={q}><h3>{q}</h3><p>{a}</p></div>)}
+            </div>
+          </div>
+        </section>
+
         <section className="pro2" aria-labelledby="pro-title" data-in="">
           <div className="wrap pro2__inner">
             <Laurels />
             <h2 id="pro-title" className="pro2__title">Perioada fondatorilor.</h2>
-            <p className="pro2__text">Intră cu Google în aplicație până pe 15 ianuarie 2027 și devii Fondator: ai toate funcțiile PRO gratuit până la lansarea comercială, apoi încă 30 de zile (sau 60, într-un echipaj). După aceea păstrezi prețul de fondator, 5 lei pe lună sau 50 lei pe an, cât timp abonamentul rămâne activ.</p>
-            <p className="pro2__text">Fără PRO, de la lansarea comercială rămân gratuite doar 8 dintre legile speciale, cu <b>accesări limitate pe lună</b>. Cu PRO, le deschizi pe toate, oricând, <b>fără limită</b>.</p>
+            <p className="pro2__text">Intră cu Google în aplicație până pe 15 ianuarie 2027 și devii Fondator: ai toate funcțiile PRO gratuit până la lansarea comercială, apoi încă 30 de zile (sau 60, într-un echipaj). După aceea păstrezi prețul de fondator, 5 lei pe lună sau 50 de lei pe an, cât timp abonamentul rămâne activ.</p>
+            <p className="pro2__text">De la lansarea comercială, în Basic rămân gratuite 8 legi speciale, cu <b>accesări limitate pe lună</b>. Celelalte legi speciale, Codul penal, regimul rutier și ghidul operativ sunt doar în PRO, <b>fără limită</b>.</p>
             <div className="plans2" data-plans="">
               <h3 className="sr-only">Prețuri</h3>
               <div className="plans2__names" role="group" aria-label="Alege planul">
@@ -307,42 +240,42 @@ export default function HomePage() {
                 <section className="plans2__plan" data-for-plan="echipaj" aria-label="Echipaj">
                   <div data-bill="an">
                     <p className="plans2__price"><span className="plans2__fig"><b className="mono">3,33 lei</b><sup className="plans2__off mono">−66,67%</sup></span><span>pe lună, de persoană, plătit anual</span></p>
-                    <p className="plans2__save"><b>40 lei pe an</b>de om · 11 bani pe zi</p>
-                    <p className="plans2__text">Cel mai mic preț din JAC. Tu și colegii de tură, 2–4 oameni, plătiți o dată pe an: 160 lei pentru un echipaj complet, de 4. PRO complet pentru fiecare.</p>
+                    <p className="plans2__save"><b>40 de lei pe an</b>de persoană · 11 bani pe zi</p>
+                    <p className="plans2__text">Cel mai mic preț din JAC. Tu și colegii de tură, 2–4 oameni, plătiți o dată pe an: 160 de lei pentru un echipaj complet, de 4. PRO complet pentru fiecare.</p>
                   </div>
                   <div data-bill="luna">
                     <p className="plans2__price"><span className="plans2__fig"><b className="mono">7 lei</b><sup className="plans2__off mono">−30%</sup></span><span>pe lună, de persoană</span></p>
-                    <p className="plans2__save"><b>28 lei pe lună</b>pentru un echipaj de 4</p>
-                    <p className="plans2__text">Plătiți lună de lună, fără angajament. Trecut pe anual, fiecare economisește 44 de lei pe an.</p>
+                    <p className="plans2__save"><b>28 de lei pe lună</b>pentru un echipaj de 4</p>
+                    <p className="plans2__text">Plătiți lună de lună, fără angajament. Cu plata anuală, fiecare economisește 44 de lei pe an.</p>
                   </div>
                 </section>
                 <section className="plans2__plan" data-for-plan="fondator" aria-label="Fondator">
                   <div data-bill="an">
                     <p className="plans2__price"><span className="plans2__fig"><b className="mono">4,17 lei</b><sup className="plans2__off mono">−58,33%</sup></span><span>pe lună, plătit anual</span></p>
-                    <p className="plans2__save"><b>50 lei pe an</b>· 14 bani pe zi</p>
-                    <p className="plans2__text">Prețul de fondator, fără să ai nevoie de echipaj: jumătate din PRO și încă 10 lei economisiți plătind anual. Rămâne al tău cât timp abonamentul e activ.</p>
+                    <p className="plans2__save"><b>50 de lei pe an</b>· 14 bani pe zi</p>
+                    <p className="plans2__text">Prețul de fondator, fără să ai nevoie de echipaj: jumătate din prețul PRO, plus 10 lei economisiți la plata anuală. Rămâne al tău cât timp abonamentul e activ.</p>
                   </div>
                   <div data-bill="luna">
                     <p className="plans2__price"><span className="plans2__fig"><b className="mono">5 lei</b><sup className="plans2__off mono">−50%</sup></span><span>pe lună</span></p>
-                    <p className="plans2__save"><b>60 lei pe an</b>plătiți lună de lună</p>
+                    <p className="plans2__save"><b>60 de lei pe an</b>plătiți lună de lună</p>
                     <p className="plans2__text">Tot ce are PRO, la jumătate de preț, lună de lună. Prețul de fondator rămâne cât timp abonamentul e activ; dacă îl oprești, revii la prețul PRO.</p>
                   </div>
                 </section>
                 <section className="plans2__plan" data-for-plan="pro" aria-label="PRO">
                   <div data-bill="an">
                     <p className="plans2__price"><span className="plans2__fig"><b className="mono">8,33 lei</b><sup className="plans2__off mono">−16,67%</sup></span><span>pe lună, plătit anual</span></p>
-                    <p className="plans2__save"><b>100 lei pe an</b>· 27 de bani pe zi</p>
-                    <p className="plans2__text">Toate modulele PRO, ghidurile vizuale, ghidul operativ și calculele avansate din ÎnGrafic. Plătit anual, economisești 20 de lei.</p>
+                    <p className="plans2__save"><b>100 de lei pe an</b>· 27 de bani pe zi</p>
+                    <p className="plans2__text">Toate modulele PRO, ghidurile vizuale, ghidul operativ și calculele avansate din ÎnGrafic. La plata anuală economisești 20 de lei.</p>
                   </div>
                   <div data-bill="luna">
                     <p className="plans2__price"><span className="plans2__fig"><b className="mono">10 lei</b></span><span>pe lună</span></p>
-                    <p className="plans2__save"><b>120 lei pe an</b>plătiți lună de lună</p>
+                    <p className="plans2__save"><b>120 de lei pe an</b>plătiți lună de lună</p>
                     <p className="plans2__text">Toate modulele PRO, ghidurile vizuale, ghidul operativ și calculele avansate din ÎnGrafic: soldul, recuperările, orele manuale, concediile și medicalele. Fără angajament.</p>
                   </div>
                 </section>
                 <section className="plans2__plan" data-for-plan="basic" aria-label="Basic">
                   <p className="plans2__price"><b className="mono">0 lei</b><span>gratuit, fără reclame</span></p>
-                  <p className="plans2__text">8 legi speciale, legislația integrală, ghidul vizual Fumat și calendarul ÎnGrafic. Acum, cele 8 legi se deschid fără limită; de la lansarea comercială vor avea un număr limitat de accesări pe lună. Codul rutier, Codul penal, celelalte ghiduri vizuale și ghidul operativ sunt în PRO, nelimitat, de la 3,33 lei pe lună în echipaj.</p>
+                  <p className="plans2__text">8 legi speciale, legislația integrală, ghidul vizual Fumat și calendarul ÎnGrafic. Acum, cele 8 legi se deschid fără limită; de la lansarea comercială vor avea un număr limitat de accesări pe lună. Codul rutier, Codul penal, celelalte ghiduri vizuale și ghidul operativ sunt doar în PRO, de la 3,33 lei pe lună în echipaj.</p>
                 </section>
               </div>
             </div>
@@ -353,23 +286,24 @@ export default function HomePage() {
                 <h3 id="cmp-title" className="cmp__title" tabIndex="-1" autoFocus>Basic sau PRO</h3>
                 <a className="cmp__close" href="#pro-title" data-close-compare="" aria-label="Închide comparația">Închide</a>
               </div>
-              <p className="cmp__lead">PRO e același pentru PRO, Fondator și Echipaj; diferă doar prețul.</p>
+              <p className="cmp__lead">Funcțiile PRO sunt aceleași pentru PRO, Fondator și Echipaj. Diferă doar prețul. Limita lunară la cele 8 legi din Basic se aplică de la lansarea comercială.</p>
               <div className="cmp__scroll">
                 <table className="cmp__table">
                   <caption className="sr-only">Ce include Basic și ce include PRO</caption>
                   <thead><tr><th scope="col">Funcție</th><th scope="col">Basic</th><th scope="col">PRO</th></tr></thead>
                   <tbody>
                     <tr className="cmp__group"><th scope="rowgroup" colSpan="3">Legislație</th></tr>
-                    <tr><th scope="row">8 legi speciale de bază<small>Legea 61/1991, 60/1991, 4/2008, 349/2002, 217/2003, 54/2012, OUG 55/2002 și OUG 97/2005. În Basic, accesările vor fi limitate pe lună de la lansarea comercială.</small></th><td>limitat, de la lansare</td><td className="cmp__pro">nelimitat</td></tr>
-                    <tr><th scope="row">Celelalte 14 legi speciale<small>arme, droguri, pirotehnice, silvic, drone, pescuit, vânătoare, pază, mediu, animale, alegeri și altele</small></th><td className="cmp__no">—</td><td className="cmp__pro">Da</td></tr>
+                    <tr><th scope="row">8 legi speciale de bază<small>Legea 61/1991, 60/1991, 4/2008, 349/2002, 217/2003, 54/2012, OUG 55/2002 și OUG 97/2005.</small></th><td>limitat pe lună</td><td className="cmp__pro">nelimitat</td></tr>
+                    <tr><th scope="row">Celelalte 29 de legi speciale<small>arme, droguri, pirotehnice, silvic, drone, frontieră, străini, incendii, protecție civilă, mediu, animale și altele</small></th><td className="cmp__no">—</td><td className="cmp__pro">Da</td></tr>
                     <tr><th scope="row">Codul penal, CPP și procedura operativă<small>4 module, 1.369 de articole</small></th><td className="cmp__no">—</td><td className="cmp__pro">Da</td></tr>
-                    <tr><th scope="row">Regim rutier, cu amenda calculată<small>10 module, 1.015 fapte și proceduri</small></th><td className="cmp__no">—</td><td className="cmp__pro">Da</td></tr>
-                    <tr><th scope="row">Legislație integrală<small>65 de acte, în text complet</small></th><td>Da</td><td className="cmp__pro">Da</td></tr>
+                    <tr><th scope="row">Regim rutier, cu amenda calculată<small>10 module, 1.024 de fapte și proceduri</small></th><td className="cmp__no">—</td><td className="cmp__pro">Da</td></tr>
+                    <tr><th scope="row">Fișe pentru penitenciare și armată<small>uzul de armă, drepturi, obligații, serviciul</small></th><td className="cmp__no">—</td><td className="cmp__pro">Da</td></tr>
+                    <tr><th scope="row">Legislație integrală<small>122 de acte, în text complet</small></th><td>Da</td><td className="cmp__pro">Da</td></tr>
                     <tr><th scope="row">Căutare în toate fișele<small>din ecranul Acasă</small></th><td className="cmp__no">—</td><td className="cmp__pro">Da</td></tr>
                     <tr><th scope="row">Favorite</th><td>până la 5</td><td className="cmp__pro">nelimitat</td></tr>
                     <tr className="cmp__group"><th scope="rowgroup" colSpan="3">Pe teren</th></tr>
-                    <tr><th scope="row">Ghiduri vizuale<small>Basic: doar Fumat · PRO: toate 12, de la Drone și Droguri la Arme, Adunări publice și Trotinete</small></th><td>1</td><td className="cmp__pro">toate 12</td></tr>
-                    <tr><th scope="row">Ghidul operativ<small>15 capitole, spețe și tipizate</small></th><td className="cmp__no">—</td><td className="cmp__pro">Da</td></tr>
+                    <tr><th scope="row">Ghiduri vizuale<small>de la Drone și Droguri la Arme, Adunări publice și Trotinete</small></th><td>doar Fumat</td><td className="cmp__pro">toate 12</td></tr>
+                    <tr><th scope="row">Ghidul operativ<small>21 de capitole, spețe și tipizate</small></th><td className="cmp__no">—</td><td className="cmp__pro">Da</td></tr>
                     <tr className="cmp__group"><th scope="rowgroup" colSpan="3">ÎnGrafic</th></tr>
                     <tr><th scope="row">Calendarul, norma și orele lucrate</th><td>Da</td><td className="cmp__pro">Da</td></tr>
                     <tr><th scope="row">Programul generat, widgeturile și alarmele de tură</th><td>Da</td><td className="cmp__pro">Da</td></tr>

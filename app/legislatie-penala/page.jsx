@@ -7,8 +7,8 @@ import PageEffects from "@/components/PageEffects";
 import { FACTS as F, Stage, Chip, MainCta, CtaBand, Disclaimer } from "@/components/ui";
 
 export const metadata = {
-  title: "Codul penal, CPP integral și 65 de acte în text complet | JAC",
-  description: "Legislația penală din JAC, offline: 4 module și 1.369 de articole. Infracțiunile cu pedeapsa, competența și măsurile, partea generală, procedura operativă și Codul de procedură penală integral. Plus 65 de coduri și acte normative în text complet, peste 4.900 de articole.",
+  title: "Codul penal și CPP offline, plus 122 de acte integrale | JAC",
+  description: "Legislația penală din JAC, offline: 4 module și 1.369 de articole. Infracțiunile cu pedeapsa, competența și măsurile, partea generală, procedura operativă și Codul de procedură penală integral. Plus 122 de acte normative în text complet, peste 9.800 de articole.",
   alternates: { canonical: "https://aplicatiajac.ro/legislatie-penala/" },
   openGraph: { title: "Codul penal și CPP integral în JAC", url: "https://aplicatiajac.ro/legislatie-penala/", siteName: "JAC", locale: "ro_RO", type: "website", images: [{ url: "https://aplicatiajac.ro/assets/img/og-jac-2026-11.jpg", width: 1200, height: 630 }] },
 };
@@ -27,6 +27,14 @@ const ACTS = [
       ["Legea nr. 295/2004", "regimul armelor și munițiilor"], ["Legea nr. 333/2003", "paza obiectivelor, bunurilor și valorilor"], ["Legea nr. 339/2005", "plantele și substanțele stupefiante și psihotrope"],
       ["Legea nr. 349/2002", "consumul produselor din tutun"], ["Legea nr. 365/2002", "comerțul electronic"], ["Legea nr. 370/2004", "alegerea Președintelui României"],
       ["Legea nr. 407/2006", "vânătoarea și fondul cinegetic"], ["Legea nr. 448/2006", "drepturile persoanelor cu handicap"], ["Legea nr. 550/2004", "Jandarmeria Română"],
+      ["Legea nr. 218/2002", "Poliția Română"], ["Legea nr. 360/2002", "statutul polițistului"], ["Legea nr. 145/2019", "statutul polițiștilor de penitenciare"],
+      ["Legea nr. 254/2013", "executarea pedepselor"], ["Legea nr. 23/2016", "uzul de armă în penitenciare"], ["Legea nr. 80/1995", "statutul cadrelor militare"],
+      ["Legea nr. 384/2006", "statutul soldaților și gradaților profesioniști"], ["Legea nr. 17/1996", "uzul de armă"], ["Legea nr. 307/2006", "apărarea împotriva incendiilor"],
+      ["Legea nr. 481/2004", "protecția civilă"], ["Legea nr. 59/2016", "accidentele majore (Seveso)"], ["Legea nr. 17/1990", "apele maritime și marea teritorială"],
+      ["Legea nr. 191/2003", "infracțiunile la transportul naval"], ["Legea nr. 84/1992", "zonele libere"], ["Legea nr. 248/2005", "circulația românilor în străinătate"],
+      ["Legea nr. 119/1996", "actele de stare civilă"], ["Legea nr. 76/2023", "semnalările SIS"], ["Legea nr. 487/2002", "sănătatea mintală"],
+      ["Legea nr. 182/2002", "informațiile clasificate"], ["Legea nr. 51/1991", "securitatea națională"], ["Legea nr. 535/2004", "combaterea terorismului"],
+      ["Legea nr. 8/1996", "dreptul de autor"], ["Legea nr. 227/2015", "Codul fiscal, titlul VIII (accize)"], ["Legea nr. 82/1993", "Delta Dunării"], ["Legea nr. 270/2017", "legea prevenirii"],
     ],
   },
   {
@@ -42,6 +50,22 @@ const ACTS = [
       ["HG nr. 301/2012", "hotărârea de aprobare a normelor Legii 333/2003"], ["Normele HG nr. 301/2012", "de aplicare a Legii 333/2003"],
       ["HG nr. 643/2020", "dronele (regulamentele UE 2019/945 și 2019/947)"], ["HG nr. 859/2021", "autorizarea zborurilor în spațiul aerian"], ["HG nr. 1102/2014", "articolele pirotehnice"],
       ["HG nr. 954/2001", "avizarea jocurilor de artificii"], ["HG nr. 146/2026", "salariul minim (punctul-amendă)"],
+      ["OUG nr. 105/2001", "frontiera de stat"], ["OUG nr. 104/2001", "Poliția de Frontieră Română"], ["OUG nr. 194/2002", "regimul străinilor"], ["OUG nr. 102/2005", "circulația cetățenilor UE"],
+      ["OUG nr. 21/2004", "managementul situațiilor de urgență"], ["HG nr. 537/2007", "contravențiile la prevenirea incendiilor"], ["OUG nr. 78/2016", "organizarea DIICOT"],
+      ["OUG nr. 19/2006", "plaja Mării Negre"], ["HG nr. 452/2003", "agrementul nautic"], ["HG nr. 1136/2007", "hotărârea de aprobare a normelor salvamar"], ["Normele HG nr. 1136/2007", "serviciile salvamar"],
+      ["HG nr. 585/2002", "hotărârea de aprobare a standardelor"], ["Standardele HG nr. 585/2002", "protecția informațiilor clasificate"], ["OUG nr. 34/2013", "pajiștile permanente"],
+      ["Normele HG nr. 1175/2007", "transportul mărfurilor periculoase"], ["OUG nr. 190/2000", "metalele prețioase"], ["HG nr. 33/2018", "contravențiile din legea prevenirii"],
+      ["HG nr. 157/2016", "hotărârea de aprobare a regulamentului"], ["Regulamentul HG nr. 157/2016", "de aplicare a Legii 254/2013"],
+    ],
+  },
+  {
+    g: "Ordine și regulamente", items: [
+      ["Ordinul nr. 58/2024", "procedurile de lucru SIS"], ["Ordinul nr. 14/2018", "ordinul de aprobare"], ["Regulamentul Ordinului nr. 14/2018", "centrele de reținere și arestare preventivă"],
+      ["Ordinul nr. 4.800/2018", "ordinul de aprobare"], ["Regulamentul Ordinului nr. 4.800/2018", "siguranța locurilor de deținere"],
+      ["Ordinul nr. 64/2013", "ordinul de aprobare"], ["Regulamentul Ordinului nr. 64/2013", "disciplina militară"],
+      ["Ordinul nr. 205/2026", "ordinul de aprobare"], ["Regulamentul Ordinului nr. 205/2026", "uniformele militare"],
+      ["Normele Ordinului nr. 488/2016", "de aplicare a Legii 487/2002"], ["Ordinul nr. 1613/2026", "transportul ocazional de produse accizabile"],
+      ["Normele Ordinului nr. 105/2016", "scutirile de accize și TVA la import"], ["Regulamentul (UE) 2019/947", "operarea dronelor"],
     ],
   },
 ];
@@ -52,14 +76,14 @@ export default function PenalPage() {
     <>
       <SiteHeader current="legislatie-penala" />
       <main id="continut">
-        <JsonLd data={{ "@context": "https://schema.org", ...crumbsLd("legislatie-penala", "Penal și CPP") }} />
+        <JsonLd data={{ "@context": "https://schema.org", ...crumbsLd("legislatie-penala", "Codul penal și CPP") }} />
         <section className="phero">
           <div className="wrap split">
             <div className="copy">
-              <ol className="crumbs" aria-label="Unde ești"><li><Link href="/">Acasă</Link></li><li aria-current="page">Penal și CPP</li></ol>
+              <ol className="crumbs" aria-label="Unde ești"><li><Link href="/">Acasă</Link></li><li aria-current="page">Codul penal și CPP</li></ol>
               <p className="eyebrow" data-r="">Legislație penală · {F.penalModules} module · {F.penalArticole} articole</p>
               <h1 className="h1" data-r="">Fapta, pedeapsa, <span className="soft">competența.</span></h1>
-              <p className="lead" data-r="">Codul penal și Codul de procedură penală, aduse la forma în vigoare. Pe fiecare fișă de infracțiune: descrierea faptei, pedeapsa, acțiunea penală, competența și măsurile procedurale.</p>
+              <p className="lead" data-r="">Codul penal și Codul de procedură penală, în forma în vigoare. Pe fiecare fișă de infracțiune: descrierea faptei, pedeapsa, acțiunea penală, competența și măsurile procedurale.</p>
               <div className="btns" data-r=""><MainCta /><a className="btn btn--glass" href="#integrale">Cele {total} de acte integrale</a></div>
             </div>
             <Stage
@@ -95,7 +119,7 @@ export default function PenalPage() {
           <div className="wrap split split--flip">
             <div className="copy">
               <p className="eyebrow" data-r="">Fișa de infracțiune</p>
-              <h2 id="fisa-title" className="h2" data-r="">Furtul, <span className="soft">de exemplu.</span></h2>
+              <h2 id="fisa-title" className="h2" data-r="">Exemplu: <span className="soft">furtul.</span></h2>
               <ol className="anat">
                 <li className="glass" data-r=""><b>Încadrarea juridică</b>: art. 228 alin. (1) Cod penal.</li>
                 <li className="glass" data-r="" style={{ "--d": 1 }}><b>Descrierea faptei</b>, din textul legii.</li>
@@ -124,8 +148,8 @@ export default function PenalPage() {
             <div className="split" style={{ alignItems: "end", marginBottom: "clamp(32px, 6vw, 56px)" }}>
               <div className="sec__head" style={{ marginBottom: 0 }}>
                 <p className="eyebrow" data-r="">Legislație integrală</p>
-                <h2 id="int-title" className="h2" data-r="">{total} de acte, <span className="soft">în text complet.</span></h2>
-                <p className="lead" data-r="">Coduri și acte normative cu tot textul, peste 4.900 de articole, salvate pe telefon și aduse la zi de pe Portalul legislativ. Cauți după denumire sau direct în conținutul articolelor, iar trimiterile din fișe și din ghiduri deschid articolul exact.</p>
+                <h2 id="int-title" className="h2" data-r="">{total} de acte, <span className="soft">în text integral.</span></h2>
+                <p className="lead" data-r="">Coduri și acte normative cu tot textul, peste 9.800 de articole, salvate pe telefon și aduse la zi de pe Portalul Legislativ. Cauți după denumire sau direct în conținutul articolelor, iar din fișe și din ghiduri ajungi direct la articolul citat.</p>
               </div>
               <Stage
                 front="app-text-integral"
@@ -147,7 +171,7 @@ export default function PenalPage() {
           </div>
         </section>
 
-        <CtaBand title="Codul, cu tot textul, offline." />
+        <CtaBand title="Codurile, în text integral, offline." />
       </main>
       <SiteFooter />
       <PageEffects page="legislatie-penala" />

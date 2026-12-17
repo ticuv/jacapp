@@ -37,7 +37,7 @@ export default function MapnPage() {
         ["Ordinul M.64/2013, regulamentul disciplinei militare", `${PORTAL}225942`],
         ["Ordinul M.205/2026, regulamentul privind uniformele militare", `${PORTAL}315756`],
       ]}
-      cta="Statutul tău, în buzunar."
+      cta="Statutul tău, mereu la tine."
     >
       <section aria-labelledby="fise">
         <h2 id="fise">Ce fișe ai</h2>

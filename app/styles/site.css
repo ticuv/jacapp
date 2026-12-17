@@ -766,7 +766,7 @@ button { -webkit-user-select: none; user-select: none; }
 .cmp__table { width: 100%; border-collapse: collapse; font-size: 1rem; }
 .cmp__table th, .cmp__table td { padding: 12px 8px; border-bottom: 1px solid #1a2438; text-align: left; vertical-align: top; }
 .cmp__table thead th { position: sticky; top: 0; background: #0b1120; color: var(--muted); font-weight: 500; font-size: var(--step-small); }
-.cmp__table td { width: 22%; white-space: nowrap; }
+.cmp__table td { width: 22%; }
 .cmp__table tbody th { font-weight: 500; }
 .cmp__table tbody th small { display: block; margin-top: 4px; font-size: var(--step-small); font-weight: 400; color: var(--muted); line-height: 1.45; }
 .cmp__group th { padding-top: 22px; color: var(--blue-l); font-weight: 600; border-bottom: 0; }
@@ -1047,3 +1047,25 @@ button { -webkit-user-select: none; user-select: none; }
 .art__jump a:hover { background: #142037; }
 .art .art__q .art__law { margin-top: 6px; font-size: var(--step-small); color: var(--blue-l); }
 .art__links { display: grid; gap: 12px; margin-top: 32px; }
+
+/* ---------- menu and footer in groups ---------- */
+.mnav__group + .mnav__group { margin-top: 28px; }
+.mnav__name, .ft__name { font-size: var(--step-small); color: var(--muted); }
+.mnav__name { margin-bottom: 6px; }
+.mnav__group a { display: flex; align-items: center; min-height: 44px; padding: 4px 0; font-size: clamp(1.5rem, 6.6vw, 2rem); letter-spacing: -0.03em; }
+.ft__name { flex-basis: 100%; }
+.ft__nav:not([aria-label="Documente"]) a { color: var(--ink); }
+@media (min-width: 1024px) {
+  .ft__top { grid-template-columns: repeat(4, auto); justify-content: space-between; gap: 56px 40px; }
+  .ft__name { flex-basis: auto; margin-bottom: 4px; }
+  .ft__legal { grid-column: 1 / -1; justify-self: start; }
+  .nav { gap: 24px; }
+  .nav a { white-space: nowrap; }
+}
+
+/* ---------- home: the structures and the short questions ---------- */
+.gal2__lead .link-arrow { margin-top: 16px; }
+.faq2 { display: grid; gap: 32px 64px; margin-top: 48px; }
+.faq2 h3 { font-size: var(--step-lead); line-height: 1.25; letter-spacing: -0.02em; }
+.faq2 p { margin-top: 10px; max-width: 56ch; color: var(--muted); }
+@media (min-width: 768px) { .faq2 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

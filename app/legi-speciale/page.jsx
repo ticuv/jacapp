@@ -8,13 +8,13 @@ import PageEffects from "@/components/PageEffects";
 import { FACTS as F, Stage, Chip, MainCta, CtaBand, Disclaimer, Lock } from "@/components/ui";
 
 export const metadata = {
-  title: "Legi speciale: 22 de pachete, 2.267 de fapte | JAC",
-  description: "Ordine publică, adunări, violența în sport, câini periculoși, fumat, violența domestică, picnic, evidența persoanelor, silvic, arme, 112, drone, pescuit, vânătoare, comerț electronic, pază, piață agricolă, droguri, pirotehnice, mediu și deșeuri, protecția animalelor și alegeri: legi speciale offline, cu încadrarea, amenda și ghidurile vizuale.",
+  title: "37 de legi speciale, cu fapte și amenzi, offline | JAC",
+  description: "Ordine publică, adunări, violența în sport, câini periculoși, fumat, violența domestică, picnic, evidența persoanelor, silvic, arme, 112, drone, pescuit, vânătoare, comerț electronic, pază, piață agricolă, droguri, pirotehnice, mediu și deșeuri, protecția animalelor, frontieră, incendii, protecție civilă și alegeri: legi speciale offline, cu încadrarea, amenda și ghidurile vizuale.",
   alternates: { canonical: "https://aplicatiajac.ro/legi-speciale/" },
-  openGraph: { title: "Legi speciale în JAC: 22 de pachete, offline", url: "https://aplicatiajac.ro/legi-speciale/", siteName: "JAC", locale: "ro_RO", type: "website", images: [{ url: "https://aplicatiajac.ro/assets/img/og-jac-2026-11.jpg", width: 1200, height: 630 }] },
+  openGraph: { title: "Legi speciale în JAC: 37 de legi, offline", url: "https://aplicatiajac.ro/legi-speciale/", siteName: "JAC", locale: "ro_RO", type: "website", images: [{ url: "https://aplicatiajac.ro/assets/img/og-jac-2026-11.jpg", width: 1200, height: 630 }] },
 };
 
-// The first 8 are BASIC (free); the rest are PREMIUM, free for Founders (signed in with Google by 15 January 2027) until the commercial launch.
+// The first 8 are BASIC (free); the rest are PRO, free for Founders (signed in with Google by 15 January 2027) until the commercial launch.
 const LAWS = [
   { d: "Ordine și liniște publică", a: "Legea 61/1991", basic: true },
   { d: "Adunări publice", a: "Legea 60/1991", basic: true, g: "Adunări publice" },
@@ -37,6 +37,21 @@ const LAWS = [
   { d: "Explozive și pirotehnice", a: "Legea 126/1995, HG 1102/2014, HG 954/2001", g: "Pirotehnice" },
   { d: "Mediu și deșeuri", a: "OUG 195/2005, OUG 92/2021, OG 2/2021, HG 1061/2008" },
   { d: "Protecția animalelor", a: "Legea 205/2004, OUG 155/2001, HG 1059/2013, HG 984/2005" },
+  { d: "Litoral și agrement nautic", a: "OUG 19/2006, HG 1136/2007, HG 452/2003" },
+  { d: "Frontiera de stat", a: "OUG 105/2001, Legea 17/1990, Legea 191/2003, Legea 84/1992" },
+  { d: "Străini și documente de călătorie", a: "OUG 194/2002, OUG 102/2005, Legea 248/2005, Legea 119/1996" },
+  { d: "Accize: țigări și alcool", a: "Legea 227/2015 (Codul fiscal), titlul VIII" },
+  { d: "Mărfuri periculoase (ADR)", a: "HG 1175/2007" },
+  { d: "Incendii (ISU)", a: "Legea 307/2006" },
+  { d: "Prevenirea incendiilor (ISU)", a: "HG 537/2007" },
+  { d: "Protecția civilă (ISU)", a: "Legea 481/2004" },
+  { d: "Situații de urgență (ISU)", a: "OUG 21/2004" },
+  { d: "Accidente majore – Seveso (ISU)", a: "Legea 59/2016" },
+  { d: "Securitate națională", a: "Legea 535/2004, Legea 51/1991" },
+  { d: "Drept de autor", a: "Legea 8/1996" },
+  { d: "Pajiști permanente", a: "OUG 34/2013" },
+  { d: "Delta Dunării", a: "Legea 82/1993" },
+  { d: "Metale prețioase", a: "OUG 190/2000" },
   { d: "Alegeri și referendum", a: "Legile 208/2015, 370/2004, 115/2015, 33/2007 și 3/2000" },
 ];
 
@@ -50,9 +65,9 @@ export default function LegiSpecialePage() {
           <div className="wrap split">
             <div className="copy">
               <ol className="crumbs" aria-label="Unde ești"><li><Link href="/">Acasă</Link></li><li aria-current="page">Legi speciale</li></ol>
-              <p className="eyebrow" data-r="">Legi speciale · {F.speciale} pachete · {F.specialeFapte} fapte</p>
-              <h1 className="h1" data-r="">Legile speciale, <span className="soft">la o căutare.</span></h1>
-              <p className="lead" data-r="">Pentru fiecare faptă: încadrarea exactă („Prevăzută de / Sancționată de”), amenda, plata în 15 zile și măsurile complementare. Iar unde contează, ghidul vizual se deschide direct din lege.</p>
+              <p className="eyebrow" data-r="">Legi speciale · {F.speciale} de legi · {F.specialeFapte} de fapte</p>
+              <h1 className="h1" data-r="">Legile speciale, <span className="soft">ușor de găsit.</span></h1>
+              <p className="lead" data-r="">Pentru fiecare faptă: încadrarea exactă („Prevăzută de / Sancționată de”), amenda, plata în 15 zile și măsurile complementare. Unde există un ghid vizual, îl deschizi direct din lege.</p>
               <div className="btns" data-r=""><MainCta /><Link className="btn btn--glass" href="/ghiduri-vizuale/">Ghidurile vizuale</Link></div>
             </div>
             <Stage
@@ -61,9 +76,9 @@ export default function LegiSpecialePage() {
               backAlt="Catalogul vizual Câini periculoși din JAC (OUG 55/2002): portretul din profil și din față al unui Pit Bull, categoria I, cu gabaritul și trăsăturile de recunoaștere; deasupra, sancțiunile categoriei și butonul spre controlul pe teren."
               backRight
               priority
-              frontAlt="Lista Legi speciale din JAC: 19 pachete legislative și 1.161 de fapte, de la Legea 61/1991 (ordine și liniște publică, 44 de fapte), Legea 60/1991, Legea 4/2008, OUG 55/2002, Legea 349/2002, Legea 217/2003, Legea 54/2012 și OUG 97/2005 la Domeniul silvic (170 de fapte)."
+              frontAlt="Lista Legi speciale din JAC, pentru profilul Poliție: 31 de legi și 1.839 de fapte, de la Legea 61/1991 (ordine și liniște publică, 44 de fapte) și Legea 60/1991 la Domeniul silvic."
             >
-              <Chip pos="tl" k="Legi speciale">{F.speciale} pachete</Chip>
+              <Chip pos="tl" k="Legi speciale">{F.speciale} de legi</Chip>
               <Chip pos="br" tone="blue" k="Fapte">{F.specialeFapte}</Chip>
             </Stage>
           </div>
@@ -73,8 +88,8 @@ export default function LegiSpecialePage() {
           <div className="wrap">
             <div className="sec__head">
               <p className="eyebrow" data-r="">Ce conține</p>
-              <h2 id="list-title" className="h2" data-r="">{F.speciale} de domenii. <span className="soft">8 gratuite.</span></h2>
-              <p className="lead" data-r="">Primele 8 legi speciale sunt gratuite, în Basic. Acum se deschid fără limită; de la lansarea comercială vor avea un număr limitat de accesări pe lună. Cu PRO le ai pe toate {F.speciale}, nelimitat. Intră cu Google până pe 15 ianuarie 2027, devii Fondator și ai PRO gratuit până la lansare, apoi la jumătate de preț.</p>
+              <h2 id="list-title" className="h2" data-r="">{F.speciale} de legi speciale. <span className="soft">8 gratuite.</span></h2>
+              <p className="lead" data-r="">Primele 8 legi speciale sunt gratuite, în Basic. Acum se deschid fără limită; de la lansarea comercială vor avea un număr limitat de accesări pe lună. Celelalte sunt doar în PRO, unde le ai pe toate {F.speciale}, nelimitat. Intră cu Google până pe 15 ianuarie 2027, devii Fondator și ai PRO gratuit până la lansare, apoi la jumătate de preț.</p>
             </div>
             <ul className="mods" style={{ marginTop: 0 }}>
               {LAWS.map((l, i) => (
@@ -82,7 +97,7 @@ export default function LegiSpecialePage() {
                   {l.basic ? <span className="dot" aria-hidden="true"><i></i></span> : <Lock />}
                   <span>
                     <b>{l.d}{l.g ? <span className="sr-only"> (are ghid vizual)</span> : null}</b>
-                    <span>{l.a}{l.g ? ` · ghid vizual: ${l.g}` : ""}{l.basic ? " · Basic" : " · PREMIUM"}</span>
+                    <span>{l.a}{l.g ? ` · ghid vizual: ${l.g}` : ""}{l.basic ? " · Basic" : " · PRO"}</span>
                   </span>
                 </li>
               ))}
@@ -95,12 +110,12 @@ export default function LegiSpecialePage() {
         <section className="sec" aria-labelledby="fisa-title">
           <div className="wrap split split--flip">
             <div className="copy">
-              <p className="eyebrow" data-r="">O lege, deschisă</p>
-              <h2 id="fisa-title" className="h2" data-r="">Ghidul, <span className="soft">deasupra faptelor.</span></h2>
-              <p className="lead" data-r="">În Legea 4/2008, de exemplu, primul lucru e ghidul „Stadion · ce nu intră în arenă”, în 8 pași. Dedesubt, fișele: încadrarea, amenda și plata în 15 zile.</p>
+              <p className="eyebrow" data-r="">Cum arată o lege</p>
+              <h2 id="fisa-title" className="h2" data-r="">Întâi ghidul, <span className="soft">apoi faptele.</span></h2>
+              <p className="lead" data-r="">În Legea 4/2008, de exemplu, ai întâi ghidul „Stadion · ce nu intră în arenă”, în 8 pași, apoi fișele cu încadrarea, amenda și plata în 15 zile.</p>
               <ul className="checks" data-r="">
                 <li><b>Filtre</b> pe act, contravenții, proceduri și infracțiuni.</li>
-                <li><b>Favorite și ordine proprie</b>: legile pe care le aplici des, primele.</li>
+                <li><b>Favorite și ordine proprie</b>: legile pe care le aplici des apar primele.</li>
                 <li><b>Căutare în toate fișele</b>, după faptă, articol sau cuvânt-cheie.</li>
               </ul>
               <Link className="link-arrow" href="/ghiduri-vizuale/">Cele 12 ghiduri vizuale</Link>
@@ -121,7 +136,7 @@ export default function LegiSpecialePage() {
           <div className="wrap" style={{ marginTop: 32 }} data-r=""><Disclaimer /></div>
         </section>
 
-        <CtaBand title="Legea specială, în buzunar." />
+        <CtaBand title="Toate legile speciale, pe telefon." />
       </main>
       <SiteFooter />
       <PageEffects page="legi-speciale" />

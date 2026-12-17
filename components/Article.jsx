@@ -48,7 +48,7 @@ export default function Article({ slug, crumb, title, h1, description, answer, a
           ) : null}
           <nav className="art__more" aria-label="Alte pagini utile">
             <h2>Citește și</h2>
-            <ul>{GUIDES.filter((g) => g.key !== slug).map((g) => <li key={g.key}><Link className="link-arrow" href={g.href}>{g.label}</Link></li>)}</ul>
+            <ul>{[...GUIDES, { key: "mutari-mai", href: "/mutari-mai/", label: "Cum te muți în MAI" }].filter((g) => g.key !== slug).map((g) => <li key={g.key}><Link className="link-arrow" href={g.href}>{g.label}</Link></li>)}</ul>
           </nav>
         </article>
         <CtaBand title={cta} text={ctaText} />

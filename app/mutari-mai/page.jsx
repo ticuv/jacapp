@@ -39,12 +39,12 @@ export default function MutariPage() {
         ["OMAI 140/2016, Anexa nr. 7, art. 12 și 14–18^2 (polițiști), forma din 24.11.2026", `${PORTAL}315585`],
         ["OMAI 177/2016, Anexa, art. 16 și 39–43^2 (cadre militare), forma din 24.11.2026", `${PORTAL}183969`],
       ]}
-      cta="Găsește-ți omul la schimb."
-      ctaText="Anunțul îl pui în câteva atingeri, din JAC, pe Android sau pe iPhone."
+      cta="Găsește colegul cu care faci schimb."
+      ctaText="Publici anunțul din JAC, pe Android sau pe iPhone."
     >
       <section aria-labelledby="schimb">
         <h2 id="schimb">Mutarea la schimb, când nu sunt posturi libere</h2>
-        <p>Regula generală cere un post vacant. Ordinele MAI prevăd însă și <b>mutarea concomitentă</b>: tu treci pe postul colegului, iar el pe al tău. E ceea ce toată lumea numește „om la schimb”.</p>
+        <p>Regula generală cere un post vacant. Ordinele MAI prevăd însă și <b>mutarea concomitentă</b>: tu treci pe postul colegului, iar el pe al tău. Între colegi i se spune „om la schimb”.</p>
         <p>Sunt două condiții: acordul amândurora și îndeplinirea cerințelor din fișa fiecărui post. Pentru polițiști, temeiul este art. 14 alin. (2) din Anexa nr. 7 la OMAI 140/2016. Pentru cadrele militare din Jandarmerie și ISU este art. 39 alin. (2) din Anexa la OMAI 177/2016.</p>
         <p>Partea grea este să găsești colegul potrivit. Pentru asta am făcut secțiunea Mutări.</p>
       </section>

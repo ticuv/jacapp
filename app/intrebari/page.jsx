@@ -15,8 +15,8 @@ export default function IntrebariPage() {
   return (
     <Article
       {...P}
-      h1={<>Întrebi. <span className="soft">Ai răspunsul și articolul de lege.</span></>}
-      answer={<>Răspunsuri scurte despre <b>legislație, ture și mutări în MAI</b>, fiecare cu temeiul legal dedesubt.</>}
+      h1={<>Întrebări și răspunsuri, <span className="soft">cu articolul de lege.</span></>}
+      answer={<>Răspunsuri scurte despre <b>legislație, ture și mutări în MAI</b>, fiecare cu temeiul legal.</>}
       ld={ANSWERS.flatMap((g) => g.items)}
       sources={[
         ["OG 2/2001 privind regimul juridic al contravențiilor", `${PORTAL}307794`],
