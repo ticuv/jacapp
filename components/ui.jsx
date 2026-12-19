@@ -130,9 +130,7 @@ export function StoreDialog() {
           </a>
           <p className="store__req">Necesită iOS 17 sau mai nou.</p>
           <div className="store__help">
-            <p><b>Nu se deschide App Store?</b> Se întâmplă când intri pe site din Facebook, Instagram sau TikTok. Copiază linkul și deschide-l în Safari sau caută „JAC Legislație și Ture” în App Store.</p>
-            <p className="store__url">{APPSTORE_URL}</p>
-            <button type="button" className="store__copy" data-copy-store={APPSTORE_URL}>Copiază linkul</button>
+            <p><b>Nu merge linkul?</b> Deschide App Store și caută <b>„JAC legislație”</b>.</p>
           </div>
         </section>
       </div>
