@@ -926,6 +926,18 @@ button { -webkit-user-select: none; user-select: none; }
 .store__opt { display: grid; gap: 10px; padding: 14px; border-radius: 16px; background: #0f1729; box-shadow: inset 0 0 0 1px rgba(127, 166, 255, .1); }
 .store__os { font-size: 13px; font-weight: 600; letter-spacing: .02em; color: var(--muted); }
 .store__soon { font-size: 13px; color: var(--gold); }
+.store__req { font-size: 13px; color: var(--muted); }
+/* the ways around a link that does not open: iPhone only */
+.store__help { display: none; gap: 10px; padding-top: 12px; border-top: 1px solid rgba(127, 166, 255, .12); font-size: 14px; line-height: 1.45; color: var(--muted); }
+.store__help b { color: var(--ink); font-weight: 600; }
+.store__url { font-size: 12px; overflow-wrap: anywhere; -webkit-user-select: all; user-select: all; }
+.store__copy { min-height: 44px; border: 0; border-radius: 12px; background: #18243d; color: var(--ink); font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; }
+.store__copy:focus-visible { outline: 2px solid var(--blue-l); outline-offset: 2px; }
+.ios .store__help { display: grid; }
+.ios .store__opt--ios { order: -1; }
+.store.is-stuck .store__help { margin: 0 -6px; padding: 12px 6px 6px; border: 0; border-radius: 12px; box-shadow: inset 0 0 0 1px var(--blue-l); }
+/* no script: the link to #descarca shows the window by itself */
+.store:target:not([open]) { display: block; position: fixed; inset: 0; z-index: 1000; height: fit-content; max-height: 100dvh; overflow: auto; box-shadow: 0 0 0 100vmax rgba(5, 7, 13, .82); }
 /* the two badges share one shape: black, rounded, the store's mark, two lines of text */
 .gp-badge, .ap-badge {
   display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 0 18px;

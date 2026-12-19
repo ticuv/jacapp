@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { PLAY_URL } from "@/components/ui";
 
 // These groups drive the desktop bar, the phone menu and the footer, so all three share the same names and order.
 const UNITS = [
@@ -57,7 +56,7 @@ export default function SiteHeader({ current }) {
             {PAGES.filter((p) => NAV.includes(p.key)).map((p) => <Link key={p.key} href={p.href} {...here(p.key)}>{p.label}</Link>)}
             <Link href="/#structuri" {...(UNITS.some((u) => u.key === current) ? { "aria-current": "true" } : {})}>Structura ta</Link>
           </nav>
-          <a className="hdr__cta" href={PLAY_URL} rel="noopener" data-open-store="" aria-haspopup="dialog" aria-label="Descarcă JAC acum">
+          <a className="hdr__cta" href="#descarca" data-open-store="" aria-haspopup="dialog" aria-label="Descarcă JAC acum">
             <span className="hdr__cta-l">Descarcă acum</span><span className="hdr__cta-s" aria-hidden="true">Descarcă</span>
           </a>
           <div className="mnav" data-mnav="">

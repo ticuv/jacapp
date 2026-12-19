@@ -75,10 +75,10 @@ export function PlayIcon() {
   );
 }
 
-/* The primary action. Without script it is a plain link to Google Play; with script it opens the store picker. */
+/* The primary action. It opens the store picker, with or without script (lib/storeScript.js). */
 export function MainCta({ size = "", className = "btn btn--primary", label = "Descarcă acum", children }) {
   return (
-    <a className={`${className} ${size}`.trim()} href={PLAY_URL} rel="noopener" data-open-store="" aria-haspopup="dialog">
+    <a className={`${className} ${size}`.trim()} href="#descarca" data-open-store="" aria-haspopup="dialog">
       {children || <span>{label}</span>}
     </a>
   );
@@ -105,7 +105,7 @@ export function AppleMark() {
 }
 
 /* The small store picker every "Descarcă acum" opens: Android goes to Google Play, iPhone to the App Store.
-   One per page (it lives in the footer); script opens it as a modal, Esc or a click outside closes it. */
+   One per page (it lives in the footer); lib/storeScript.js opens it as a modal, Esc or a click outside closes it. */
 export function StoreDialog() {
   return (
     <dialog className="store" id="descarca" aria-labelledby="store-title">
@@ -128,6 +128,12 @@ export function StoreDialog() {
             <AppleMark />
             <span><small>Descarcă acum din</small><b>App Store</b></span>
           </a>
+          <p className="store__req">Necesită iOS 17 sau mai nou.</p>
+          <div className="store__help">
+            <p><b>Nu se deschide App Store?</b> Se întâmplă când intri pe site din Facebook, Instagram sau TikTok. Copiază linkul și deschide-l în Safari sau caută „JAC Legislație și Ture” în App Store.</p>
+            <p className="store__url">{APPSTORE_URL}</p>
+            <button type="button" className="store__copy" data-copy-store={APPSTORE_URL}>Copiază linkul</button>
+          </div>
         </section>
       </div>
     </dialog>
